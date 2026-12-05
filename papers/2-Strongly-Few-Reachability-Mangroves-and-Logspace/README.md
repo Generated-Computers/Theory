@@ -2,7 +2,7 @@
 
 **Author:** Generated Computers
 
-**Date:** November 24, 2026
+**Date:** November 24, 2026; updated December 5, 2026
 
 ## Citation
 
@@ -39,8 +39,10 @@ $`\mathrm{STCON}_{\mathrm{sf}}`$ is $`\mathrm{StrongFewL}`$-hard.
 
 In deterministic logspace, $`\mathrm{STCON}_{\mathrm{sf}}`$ is decidable in space
 $`O(b+\log M)`$, where $`b`$ is the largest cyclomatic number of a block of the underlying
-undirected graph, in space $`O(k\lambda+\log M)`$, where $`\lambda`$ is the smaller of the numbers
-of sources and sinks, and in space $`O((\gamma+1)\log M)`$, where $`\gamma`$ is the largest cycle
+undirected graph, in space $`O(k\lambda+\log M)`$ and in space
+$`O(\log M\cdot(1+\log(k\lambda+1)/\log\log M))`$, where $`\lambda`$ is the smaller of the
+numbers of sources and sinks, so in $`\mathrm{L}`$ when $`k\lambda`$ is polylogarithmic, and in
+space $`O((\gamma+1)\log M)`$, where $`\gamma`$ is the largest cycle
 rank of a weak component. For mangroves ($`k=1`$) we show that reachability, path mass, parents in
 the hidden out-tree, ranking, unranking and cone listing are pairwise equivalent under
 promise-respecting logspace reductions, and that the total language is in $`\mathrm{L}`$ if and
@@ -53,7 +55,7 @@ mangroves that is optimal for every $`k`$; we also prove $`c+1\le r\le2^c`$ for 
 with $`r`$ paths and cyclomatic number $`c`$, with equality $`r=2^c`$ exactly for chains of bridges
 and cycles, and a finite forbidden-subdivision characterization of $`k`$-strong unambiguity. All
 results are proved in full from the imported theorems stated in the paper; nothing places mangrove
-reachability in $`\mathrm{L}`$. A few counts (of obstructions, extremal densities and least factor
+reachability in $`\mathrm{L}`$ in general. A few counts (of obstructions, extremal densities and least factor
 numbers) were obtained by computer and are labelled as such.
 
 ## Main results
@@ -88,6 +90,16 @@ promise problems are kept as promise problems (Section 2.4).
   $`O(\mathrm{bcw}+\log M)`$, $`O(k\lambda+\log M)`$, $`O((\gamma+1)\log M)`$; logspace for logarithmic
   parameters. Proved in full. Robustification barrier (Theorem 17.1), functional versions
   (Corollary 16.4).
+- **Theorem 12.8 and Corollary 12.9 (leaf-budget recursion; added 5 December 2026).**
+  STCON_sf in space $`O(\log M\cdot(1+\log(k\lambda+1)/\log\log M))`$ and time
+  $`M^{O(1+\log(k\lambda+1)/\log\log M)}`$. So the restriction to $`k\lambda\le\log^dM`$ is in
+  $`\mathrm{L}`$ for every constant $`d`$ (before: $`k\lambda=O(\log M)`$ for $`\mathrm{L}`$, and
+  $`\mathrm{SC}^d`$ for $`\log^dM`$), and in particular reachability on mangroves with
+  polylogarithmically many sources or sinks is in $`\mathrm{L}`$. Without restriction this is a
+  direct proof of $`\mathrm{DSPACE}(O(\log^2M/\log\log M))`$ that uses neither ReachUL nor
+  Allender–Lange. Proved in full; it does not answer Allender's question, since a mangrove can have
+  linearly many sources and sinks. We have not found the dependence on $`k\lambda`$ in the
+  literature, but the search was short.
 - **Theorem 1.15 (= Theorems 20.3, 20.4, 21.2, Proposition 21.5).** Level partition into
   $`\lfloor\log_2k\rfloor+1`$ path-convex mangroves (optimal), factorization into
   $`2\lfloor\log_2k\rfloor+1`$ mangrove factors, lower bound for the transitive tournament. Proved
@@ -185,3 +197,11 @@ certified-lift proof are ours.
 subfolders; every script finishing within about three minutes was rerun (all passed); two long runs
 (`check_obstructions.py`, about 10 min, and `check_density.py 8 6`, about 7 min) were not rerun and
 their recorded outputs are included.
+
+## Version notes
+
+- **5 December 2026.** Added Section 12.4 (leaf-budget recursion: Theorem 12.8, Corollary 12.9,
+  Remark 12.10), the corresponding statement in Theorem 1.9 and the abstract, and the check
+  `verification/logspace/leafrec/` (described in Appendix B). Before release the proof was
+  checked line by line against the notation of Section 12, and the test was re-run with the
+  recorded output. No other part of the paper changed; the theorem numbers are unchanged.

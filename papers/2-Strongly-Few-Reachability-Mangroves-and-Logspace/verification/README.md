@@ -48,6 +48,9 @@ rerun (marked below); their recorded outputs are in `factorization/out_obstructi
 | `cycle_signatures.py [seed]` | Theorem 14.4 (signature counting and cycle detection); Lemma 15.1 against Tarjan's algorithm; Lemma 15.2 (route lemma and product formula); the decider of Theorem 15.3 in 301,045 runs | 81 s | 0 errors |
 | `robustification.py [seed]` | all claims of Theorem 17.1 (including infinite counts and connectivity); Propositions 16.1, 16.2 and 17.4 | 1 s | 0 errors |
 | `examples.py` | Table 2 (Remark 15.6) | < 1 s | table reproduced |
+| `leafrec/test.py` | the algorithm of Theorem 12.8 (leaf-budget recursion), all caps, B = 2, 3, against brute-force walk counts: all digraphs with loops on <= 4 vertices (k <= 2), all upward mangroves on 5 and 6 vertices under random relabellings, 2,000 random digraphs on 5-7 vertices; 2,926,066 total-language runs and 699,170 promise runs | 32 s | 0 mismatches (output in `leafrec/test_results.txt`) |
+| `leafrec/bench.py`, `leafrec/bench_smallB.py` | peak stored bits and number of levels on random mangroves with up to 200 vertices | minutes | levels as predicted (`leafrec/bench*_results.txt`) |
+| `leafrec/leafrec.py`, `leafrec/test2.py` | the algorithm with a bit-accounted frame model; further random tests | - | - |
 | `common.py` | helper module | - | - |
 
 ## `factorization/` (from "Strongly-Few Path Matrices Factor into Logarithmically Many Mangroves")

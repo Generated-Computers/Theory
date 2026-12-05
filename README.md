@@ -68,7 +68,7 @@ survived the review was rewritten as a standalone paper. On 21 November 2026 a 7
 9 September 2026 on strongly-few reachability was rewritten as the five manuscripts of family 012.
 On 24 November 2026 the 60 manuscripts were consolidated into nine papers and three short notes;
 the paper on random and smoothed instances was replaced by a stronger version that extends the
-hardness from noise 1/64 to every level below 4/9. On 28 November 2026 that paper was replaced by a newer version, with hardness up to 0.4468 and an algorithm for every base above 0.7288, after a section-by-section check.
+hardness from noise 1/64 to every level below 4/9. On 28 November 2026 that paper was replaced by a newer version, with hardness up to 0.4468 and an algorithm for every base above 0.7288, after a section-by-section check. On 5 December 2026 a new theorem, found after the consolidation, was added to paper 2: a leaf-budget recursion that puts reachability on mangroves with polylogarithmically many sources or sinks in L.
 
 - **Proofs were checked against the sources.** Gaps were filled where possible; otherwise the
   proof is labelled a sketch.

@@ -1,0 +1,46 @@
+n= 30 lam=  3 B=2 levels=2 pred=2 peak= 182 bound= 190 0
+n= 30 lam=  3 B=3 levels=2 pred=2 peak= 182 bound= 192 0
+n= 30 lam=  3 B=5 levels=1 pred=1 peak=  96 bound= 101 0
+n= 30 lam= 10 B=2 levels=4 pred=4 peak= 370 bound= 396 0
+n= 30 lam= 10 B=3 levels=3 pred=3 peak= 279 bound= 300 0
+n= 30 lam= 10 B=5 levels=2 pred=2 peak= 193 bound= 210 0
+n= 30 lam= 24 B=2 levels=5 pred=5 peak= 473 bound= 515 0
+n= 30 lam= 24 B=3 levels=3 pred=3 peak= 287 bound= 312 0
+n= 30 lam= 24 B=5 levels=2 pred=2 peak= 200 bound= 218 0
+n= 60 lam=  3 B=2 levels=2 pred=2 peak= 210 bound= 218 0
+n= 60 lam=  3 B=3 levels=2 pred=2 peak= 210 bound= 220 0
+n= 60 lam=  3 B=5 levels=1 pred=1 peak= 110 bound= 115 0
+n= 60 lam= 10 B=2 levels=4 pred=4 peak= 425 bound= 452 0
+n= 60 lam= 10 B=3 levels=3 pred=3 peak= 322 bound= 342 0
+n= 60 lam= 10 B=5 levels=2 pred=2 peak= 220 bound= 238 0
+n= 60 lam= 18 B=2 levels=5 pred=5 peak= 540 bound= 585 0
+n= 60 lam= 18 B=3 levels=3 pred=3 peak= 325 bound= 354 0
+n= 60 lam= 18 B=5 levels=2 pred=2 peak= 228 bound= 246 0
+n=100 lam=  3 B=2 levels=2 pred=2 peak= 238 bound= 246 0
+n=100 lam=  3 B=3 levels=2 pred=2 peak= 238 bound= 248 0
+n=100 lam=  3 B=5 levels=1 pred=1 peak= 124 bound= 129 0
+n=100 lam= 10 B=2 levels=4 pred=4 peak= 482 bound= 508 0
+n=100 lam= 10 B=3 levels=3 pred=3 peak= 364 bound= 384 0
+n=100 lam= 10 B=5 levels=2 pred=2 peak= 248 bound= 266 0
+n=100 lam= 25 B=2 levels=5 pred=5 peak= 614 bound= 655 0
+n=100 lam= 25 B=3 levels=3 pred=3 peak= 371 bound= 396 0
+n=100 lam= 25 B=5 levels=3 pred=3 peak= 376 bound= 411 0
+n=100 lam= 27 B=2 levels=5 pred=5 peak= 613 bound= 655 0
+n=100 lam= 27 B=3 levels=4 pred=4 peak= 492 bound= 528 0
+n=100 lam= 27 B=5 levels=3 pred=3 peak= 376 bound= 411 0
+n=150 lam=  3 B=2 levels=2 pred=2 peak= 266 bound= 274 0
+n=150 lam=  3 B=3 levels=2 pred=2 peak= 266 bound= 276 0
+n=150 lam=  3 B=5 levels=1 pred=1 peak= 138 bound= 143 0
+n=150 lam= 10 B=2 levels=4 pred=4 peak= 538 bound= 564 0
+n=150 lam= 10 B=3 levels=3 pred=3 peak= 406 bound= 426 0
+n=150 lam= 10 B=5 levels=2 pred=2 peak= 277 bound= 294 0
+n=150 lam= 25 B=2 levels=5 pred=5 peak= 684 bound= 725 0
+n=150 lam= 25 B=3 levels=3 pred=3 peak= 413 bound= 438 0
+n=150 lam= 25 B=5 levels=3 pred=3 peak= 419 bound= 453 0
+n=150 lam= 50 B=2 levels=6 pred=6 peak= 832 bound= 894 0
+n=150 lam= 50 B=3 levels=4 pred=4 peak= 558 bound= 600 0
+n=150 lam= 50 B=5 levels=3 pred=3 peak= 426 bound= 465 0
+n=150 lam= 92 B=2 levels=7 pred=7 peak= 977 bound=1071 0
+n=150 lam= 92 B=3 levels=5 pred=5 peak= 699 bound= 770 0
+n=150 lam= 92 B=5 levels=3 pred=3 peak= 438 bound= 477 0
+OK

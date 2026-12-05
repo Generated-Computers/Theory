@@ -1,0 +1,5 @@
+n<=3 all digraphs done {'total': 18696, 'promise': 368} 0.0
+n=4 all 65536 digraphs incl. loops (superset of loopless), k=1,2, B=2 done {'total': 2115848, 'promise': 3680} 6.4
+n=5: 326 upper-triangular mangroves (all DAG shapes), relabelled; done {'total': 2213648, 'promise': 101480} 9.1
+n=6: 3941 upper-triangular mangroves (all DAG shapes), relabelled; done {'total': 2781152, 'promise': 668984} 28.3
+random digraphs n=5..7 done {'total': 2926066, 'promise': 699170} 31.4

@@ -1,0 +1,53 @@
+n= 20 lambda=  1 B= 9 levels=1 (pred 1) peak_bits=   95  bound=  104  peak/log2n=22.0  (1+log lam/loglog n)=1.47 0 s
+n= 20 lambda=  1 B= 9 levels=1 (pred 1) peak_bits=   95  bound=  104  peak/log2n=22.0  (1+log lam/loglog n)=1.47 0 s
+n= 20 lambda=  2 B= 9 levels=1 (pred 1) peak_bits=   95  bound=  104  peak/log2n=22.0  (1+log lam/loglog n)=1.75 0 s
+n= 20 lambda=  2 B= 9 levels=1 (pred 1) peak_bits=   95  bound=  104  peak/log2n=22.0  (1+log lam/loglog n)=1.75 0 s
+n= 20 lambda=  4 B= 9 levels=1 (pred 1) peak_bits=   99  bound=  108  peak/log2n=22.9  (1+log lam/loglog n)=2.10 0 s
+n= 20 lambda=  4 B= 9 levels=1 (pred 1) peak_bits=   99  bound=  108  peak/log2n=22.9  (1+log lam/loglog n)=2.10 0 s
+n= 20 lambda=  8 B= 9 levels=1 (pred 1) peak_bits=  103  bound=  112  peak/log2n=23.8  (1+log lam/loglog n)=2.50 0 s
+n= 20 lambda=  6 B= 9 levels=1 (pred 1) peak_bits=   99  bound=  108  peak/log2n=22.9  (1+log lam/loglog n)=2.33 0 s
+n= 20 lambda= 13 B= 9 levels=2 (pred 2) peak_bits=  198  bound=  224  peak/log2n=45.8  (1+log lam/loglog n)=2.80 0 s
+n= 20 lambda= 11 B= 9 levels=2 (pred 2) peak_bits=  198  bound=  224  peak/log2n=45.8  (1+log lam/loglog n)=2.70 0 s
+n= 50 lambda=  1 B=12 levels=1 (pred 1) peak_bits=  109  bound=  121  peak/log2n=19.3  (1+log lam/loglog n)=1.40 0 s
+n= 50 lambda=  1 B=12 levels=1 (pred 1) peak_bits=  109  bound=  121  peak/log2n=19.3  (1+log lam/loglog n)=1.40 0 s
+n= 50 lambda=  2 B=12 levels=1 (pred 1) peak_bits=  109  bound=  121  peak/log2n=19.3  (1+log lam/loglog n)=1.63 0 s
+n= 50 lambda=  2 B=12 levels=1 (pred 1) peak_bits=  109  bound=  121  peak/log2n=19.3  (1+log lam/loglog n)=1.63 0 s
+n= 50 lambda=  4 B=12 levels=1 (pred 1) peak_bits=  113  bound=  125  peak/log2n=20.0  (1+log lam/loglog n)=1.93 0 s
+n= 50 lambda=  4 B=12 levels=1 (pred 1) peak_bits=  113  bound=  125  peak/log2n=20.0  (1+log lam/loglog n)=1.93 0 s
+n= 50 lambda=  8 B=12 levels=1 (pred 1) peak_bits=  117  bound=  129  peak/log2n=20.7  (1+log lam/loglog n)=2.27 0 s
+n= 50 lambda=  8 B=12 levels=1 (pred 1) peak_bits=  117  bound=  129  peak/log2n=20.7  (1+log lam/loglog n)=2.27 0 s
+n= 50 lambda= 16 B=12 levels=2 (pred 2) peak_bits=  230  bound=  266  peak/log2n=40.8  (1+log lam/loglog n)=2.64 0 s
+n= 50 lambda= 15 B=12 levels=2 (pred 2) peak_bits=  230  bound=  266  peak/log2n=40.8  (1+log lam/loglog n)=2.60 0 s
+n= 50 lambda= 27 B=12 levels=2 (pred 2) peak_bits=  230  bound=  266  peak/log2n=40.8  (1+log lam/loglog n)=2.93 0 s
+n= 50 lambda= 21 B=12 levels=2 (pred 2) peak_bits=  230  bound=  266  peak/log2n=40.8  (1+log lam/loglog n)=2.79 0 s
+n=100 lambda=  1 B=14 levels=1 (pred 1) peak_bits=  123  bound=  137  peak/log2n=18.5  (1+log lam/loglog n)=1.37 0 s
+n=100 lambda=  1 B=14 levels=1 (pred 1) peak_bits=  123  bound=  137  peak/log2n=18.5  (1+log lam/loglog n)=1.37 0 s
+n=100 lambda=  2 B=14 levels=1 (pred 1) peak_bits=  123  bound=  137  peak/log2n=18.5  (1+log lam/loglog n)=1.58 0 s
+n=100 lambda=  2 B=14 levels=1 (pred 1) peak_bits=  123  bound=  137  peak/log2n=18.5  (1+log lam/loglog n)=1.58 0 s
+n=100 lambda=  4 B=14 levels=1 (pred 1) peak_bits=  127  bound=  141  peak/log2n=19.1  (1+log lam/loglog n)=1.85 0 s
+n=100 lambda=  4 B=14 levels=1 (pred 1) peak_bits=  127  bound=  141  peak/log2n=19.1  (1+log lam/loglog n)=1.85 0 s
+n=100 lambda=  8 B=14 levels=1 (pred 1) peak_bits=  131  bound=  145  peak/log2n=19.7  (1+log lam/loglog n)=2.16 0 s
+n=100 lambda=  8 B=14 levels=1 (pred 1) peak_bits=  131  bound=  145  peak/log2n=19.7  (1+log lam/loglog n)=2.16 0 s
+n=100 lambda= 16 B=14 levels=2 (pred 2) peak_bits=  259  bound=  298  peak/log2n=39.0  (1+log lam/loglog n)=2.50 0 s
+n=100 lambda= 16 B=14 levels=2 (pred 2) peak_bits=  259  bound=  298  peak/log2n=39.0  (1+log lam/loglog n)=2.50 0 s
+n=100 lambda= 25 B=14 levels=2 (pred 2) peak_bits=  259  bound=  298  peak/log2n=39.0  (1+log lam/loglog n)=2.72 0 s
+n=100 lambda= 25 B=14 levels=2 (pred 2) peak_bits=  260  bound=  298  peak/log2n=39.1  (1+log lam/loglog n)=2.72 0 s
+n=100 lambda= 48 B=14 levels=2 (pred 2) peak_bits=  266  bound=  306  peak/log2n=40.0  (1+log lam/loglog n)=3.06 0 s
+n=100 lambda= 48 B=14 levels=2 (pred 2) peak_bits=  266  bound=  306  peak/log2n=40.0  (1+log lam/loglog n)=3.06 0 s
+n=200 lambda=  1 B=16 levels=1 (pred 1) peak_bits=  140  bound=  156  peak/log2n=18.3  (1+log lam/loglog n)=1.34 0 s
+n=200 lambda=  1 B=16 levels=1 (pred 1) peak_bits=  140  bound=  156  peak/log2n=18.3  (1+log lam/loglog n)=1.34 0 s
+n=200 lambda=  2 B=16 levels=1 (pred 1) peak_bits=  140  bound=  156  peak/log2n=18.3  (1+log lam/loglog n)=1.54 0 s
+n=200 lambda=  2 B=16 levels=1 (pred 1) peak_bits=  140  bound=  156  peak/log2n=18.3  (1+log lam/loglog n)=1.54 0 s
+n=200 lambda=  4 B=16 levels=1 (pred 1) peak_bits=  144  bound=  160  peak/log2n=18.8  (1+log lam/loglog n)=1.79 0 s
+n=200 lambda=  4 B=16 levels=1 (pred 1) peak_bits=  144  bound=  160  peak/log2n=18.8  (1+log lam/loglog n)=1.79 0 s
+n=200 lambda=  8 B=16 levels=1 (pred 1) peak_bits=  148  bound=  164  peak/log2n=19.4  (1+log lam/loglog n)=2.08 0 s
+n=200 lambda=  8 B=16 levels=1 (pred 1) peak_bits=  148  bound=  164  peak/log2n=19.4  (1+log lam/loglog n)=2.08 1 s
+n=200 lambda= 16 B=16 levels=2 (pred 2) peak_bits=  293  bound=  336  peak/log2n=38.3  (1+log lam/loglog n)=2.39 1 s
+n=200 lambda= 16 B=16 levels=2 (pred 2) peak_bits=  292  bound=  336  peak/log2n=38.2  (1+log lam/loglog n)=2.39 1 s
+n=200 lambda= 32 B=16 levels=2 (pred 2) peak_bits=  297  bound=  344  peak/log2n=38.9  (1+log lam/loglog n)=2.72 1 s
+n=200 lambda= 32 B=16 levels=2 (pred 2) peak_bits=  297  bound=  344  peak/log2n=38.9  (1+log lam/loglog n)=2.72 1 s
+n=200 lambda= 53 B=16 levels=2 (pred 2) peak_bits=  301  bound=  344  peak/log2n=39.4  (1+log lam/loglog n)=2.96 1 s
+n=200 lambda= 48 B=16 levels=2 (pred 2) peak_bits=  300  bound=  344  peak/log2n=39.2  (1+log lam/loglog n)=2.91 1 s
+n=200 lambda= 96 B=16 levels=2 (pred 2) peak_bits=  304  bound=  352  peak/log2n=39.8  (1+log lam/loglog n)=3.25 1 s
+n=200 lambda=107 B=16 levels=2 (pred 2) peak_bits=  304  bound=  352  peak/log2n=39.8  (1+log lam/loglog n)=3.30 1 s
+total-language random checks n<=30 OK
