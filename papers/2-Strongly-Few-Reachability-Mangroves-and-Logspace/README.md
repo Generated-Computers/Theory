@@ -100,6 +100,11 @@ promise problems are kept as promise problems (Section 2.4).
   Allender–Lange. Proved in full; it does not answer Allender's question, since a mangrove can have
   linearly many sources and sinks. We have not found the dependence on $`k\lambda`$ in the
   literature, but the search was short.
+- **Proposition 7.9 (one cone does not suffice; added 5 December 2026).** The two-cone algorithm of
+  Apers and Edenhofer estimates an entry of the effective pseudoinverse of I − A. Under a bound
+  on the walks from s alone, already with k = 1, this entry can be O(n^(−1/2)) while
+  N(s,t) = 1, for every threshold ζ ≥ n^(−c). So their method needs both cone bounds, as they
+  suspected. Proved in full. It concerns this estimator only, not other quantum algorithms.
 - **Theorem 1.15 (= Theorems 20.3, 20.4, 21.2, Proposition 21.5).** Level partition into
   $`\lfloor\log_2k\rfloor+1`$ path-convex mangroves (optimal), factorization into
   $`2\lfloor\log_2k\rfloor+1`$ mangrove factors, lower bound for the transitive tournament. Proved
@@ -205,3 +210,9 @@ their recorded outputs are included.
   `verification/logspace/leafrec/` (described in Appendix B). Before release the proof was
   checked line by line against the notation of Section 12, and the test was re-run with the
   recorded output. No other part of the paper changed; the theorem numbers are unchanged.
+- **5 December 2026, second update.** Added Proposition 7.9 (the effective-pseudoinverse method
+  of Apers and Edenhofer needs both cone bounds), a sentence on it in Section 1.2, and a sentence
+  in Remark 12.10 on where a quantum advantage through STCON_sf can lie. Corrected the theorem
+  numbers cited from Apers and Edenhofer: they are now those of the CCC 2025 version (Theorem 2,
+  Corollary 3, Theorem 4); the bibliography entry gives the arXiv numbers (1.2, unnumbered, 1.3).
+  The earlier citations "Theorem 1.4" and "Corollary 1.3" matched no version.

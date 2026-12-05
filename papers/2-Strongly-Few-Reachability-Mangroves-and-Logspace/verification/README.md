@@ -37,6 +37,7 @@ rerun (marked below); their recorded outputs are in `factorization/out_obstructi
 | `fingerprints.py [trials]` | Theorem 11.1 (a)-(c) on 10,654 endpoints with real primes; Lemma 11.2 against enumerated walks; the root-budget decision of Theorem 11.3; controls: floor decoding wrong on 181 endpoints, one evaluation point wrong on 518 | 8 s | 0 failures |
 | `zero_test.py` | Propositions 10.1, 10.2, 10.3 | 1 s | 0 failures |
 | `strongfew_hardness.py` | the construction of Theorem 8.1 with subdivided parallel transitions | < 1 s | 0 failures |
+| `pinv_barrier.py` | the bound in the proof of Proposition 7.9, evaluated from exact walk counts for the threshold 1/(10n^4): L⁺_ζ(s,t) <= 0.023 for m = 60, r = 2000, and <= 0.015 for r = 5000, while N(s,t) = 1. It evaluates the inequalities of the proof; it does not compute a singular value decomposition | < 1 s | output in `out_pinv_barrier.txt` |
 | `walks.py` | helper module | - | - |
 
 ## `logspace/` (from "Total Strongly-Few Reachability Is in Logspace for Logarithmic Block-Cyclomatic Width")

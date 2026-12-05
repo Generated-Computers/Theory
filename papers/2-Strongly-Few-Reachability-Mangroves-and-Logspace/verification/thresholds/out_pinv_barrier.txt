@@ -1,0 +1,4 @@
+m= 40 r=2000 n= 2124  u_t^2=0.99950  delta=9.3e-02  L+_zeta(s,t) <= 0.5976   (true N(s,t) = 1)
+m= 60 r=2000 n= 2184  u_t^2=0.99950  delta=9.9e-08  L+_zeta(s,t) <= 0.0229   (true N(s,t) = 1)
+m= 80 r=5000 n= 5244  u_t^2=0.99980  delta=1.3e-12  L+_zeta(s,t) <= 0.0143   (true N(s,t) = 1)
+m=120 r=5000 n= 5364  u_t^2=0.99980  delta=1.2e-24  L+_zeta(s,t) <= 0.0143   (true N(s,t) = 1)
