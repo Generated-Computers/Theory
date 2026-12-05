@@ -51,6 +51,7 @@ rerun (marked below); their recorded outputs are in `factorization/out_obstructi
 | `examples.py` | Table 2 (Remark 15.6) | < 1 s | table reproduced |
 | `leafrec/test.py` | the algorithm of Theorem 12.8 (leaf-budget recursion), all caps, B = 2, 3, against brute-force walk counts: all digraphs with loops on <= 4 vertices (k <= 2), all upward mangroves on 5 and 6 vertices under random relabellings, 2,000 random digraphs on 5-7 vertices; 2,926,066 total-language runs and 699,170 promise runs | 32 s | 0 mismatches (output in `leafrec/test_results.txt`) |
 | `leafrec/bench.py`, `leafrec/bench_smallB.py` | peak stored bits and number of levels on random mangroves with up to 200 vertices | minutes | levels as predicted (`leafrec/bench*_results.txt`) |
+| `leafrec/test_rooted.py` | Theorem 12.11: the RootFew_k decider and the promise algorithm with doubling caps, k <= 2 on all digraphs with loops on <= 4 vertices and all s, t, and k <= 3 on 3,000 random graphs on 5-9 vertices with an arbitrary (also cyclic) part outside the forward cone of s, 30% perturbed; 2,158,050 decider runs and 203,648 promise runs | 25 s | 0 mismatches (`leafrec/out_rooted.txt`) |
 | `leafrec/leafrec.py`, `leafrec/test2.py` | the algorithm with a bit-accounted frame model; further random tests | - | - |
 | `common.py` | helper module | - | - |
 

@@ -1,0 +1,6 @@
+all digraphs with loops on 1 vertices: total 8, promise 4, 0.0 s
+all digraphs with loops on 2 vertices: total 264, promise 84, 0.0 s
+all digraphs with loops on 3 vertices: total 18696, promise 3108, 0.1 s
+all digraphs with loops on 4 vertices: total 2115848, promise 165988, 14.8 s
+random rooted instances n=5..9 (30% perturbed): total 2158050, promise 203648, 24.5 s
+0 mismatches

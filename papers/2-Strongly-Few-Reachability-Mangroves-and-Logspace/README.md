@@ -105,6 +105,13 @@ promise problems are kept as promise problems (Section 2.4).
   on the walks from s alone, already with k = 1, this entry can be O(n^(−1/2)) while
   N(s,t) = 1, for every threshold ζ ≥ n^(−c). So their method needs both cone bounds, as they
   suspected. Proved in full. It concerns this estimator only, not other quantum algorithms.
+- **Theorem 12.11 and Remark 12.12 (rooted leaf-budget recursion; added 5 December 2026).** The
+  same recursion decides the rooted language RootFew_k, in particular Lange's ReachUL-complete
+  language STCON_ru, in space $`O(\log M\cdot(1+\log(k\tau^++1)/\log\log M))`$, where
+  $`\tau^+`$ is the number of sinks; under the promise the parameter is the number of sinks
+  reachable from s. So STCON_ru with polylogarithmically many sinks is in L, and a BQL algorithm
+  for STCON_ru (which would give ReachUL ⊆ BQL) only has to handle graphs with more sinks. The
+  graphs of Proposition 7.9 have one reachable sink. Proved in full.
 - **Theorem 1.15 (= Theorems 20.3, 20.4, 21.2, Proposition 21.5).** Level partition into
   $`\lfloor\log_2k\rfloor+1`$ path-convex mangroves (optimal), factorization into
   $`2\lfloor\log_2k\rfloor+1`$ mangrove factors, lower bound for the transitive tournament. Proved
@@ -216,3 +223,6 @@ their recorded outputs are included.
   numbers cited from Apers and Edenhofer: they are now those of the CCC 2025 version (Theorem 2,
   Corollary 3, Theorem 4); the bibliography entry gives the arXiv numbers (1.2, unnumbered, 1.3).
   The earlier citations "Theorem 1.4" and "Corollary 1.3" matched no version.
+- **5 December 2026, third update.** Added Section 12.5 (Theorem 12.11, Remark 12.12: the
+  leaf-budget recursion for the rooted languages, including STCON_ru), a sentence in Section 1.3,
+  and the check `verification/logspace/leafrec/test_rooted.py`.
