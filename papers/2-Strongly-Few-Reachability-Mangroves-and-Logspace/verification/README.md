@@ -38,6 +38,7 @@ rerun (marked below); their recorded outputs are in `factorization/out_obstructi
 | `zero_test.py` | Propositions 10.1, 10.2, 10.3 | 1 s | 0 failures |
 | `strongfew_hardness.py` | the construction of Theorem 8.1 with subdivided parallel transitions | < 1 s | 0 failures |
 | `svd_check.py` | Proposition 7.10 with an exact SVD (one-sided Jacobi, pure Python) of I − A for the barrier graphs with 73 and 139 vertices: L⁻¹(s,t) = 1 recovered; truncated SVD, a random threshold in [ζ,2ζ), Tikhonov and the polynomial filter all give 0.0256 (r = 40) and 0.0101 (r = 100), below the proof's bound | 4 s | output in `out_svd_check.txt` |
+| `lay_svd.c` | Proposition 7.10(b): exact SVD (one-sided Jacobi, C) of I − A for the layered graph of Apers–Edenhofer built from the barrier graph, 380 / 930 / 1,260 vertices; L⁻¹((s,0),(t,n)) = 1 recovered, the four filters give 0.07–0.16 on the two larger graphs, κ as in the proof. Also the reversed instance (backward promise, no proof): 0.09–0.11 | 4 min | output in `out_lay_svd.txt` |
 | `pinv_barrier.py` | the bound in the proof of Proposition 7.10 for the truncated inverse, evaluated from exact walk counts for the threshold 1/(10n^4): L⁺_ζ(s,t) <= 0.023 for m = 60, r = 2000, and <= 0.015 for r = 5000, while N(s,t) = 1. It evaluates the inequalities of the proof; it does not compute a singular value decomposition | < 1 s | output in `out_pinv_barrier.txt` |
 | `walks.py` | helper module | - | - |
 

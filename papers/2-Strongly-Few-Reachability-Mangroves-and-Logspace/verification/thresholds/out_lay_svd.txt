@@ -1,0 +1,25 @@
+forward  m=4 r=4 |V(G)|=19 |V(lay G)|=380 sweeps=22 off=8.9e-16 sigma_min=2.84e-03 sigma_max=5.24  Linv((s,0),(t,n))=1.000000  kappa=0.3453 theta=4.2e-03
+   truncated SVD                L^f((s,0),(t,n)) = +0.3439   proof bound 2.180
+   fuzzy threshold [z,2z)       L^f((s,0),(t,n)) = +0.3439   proof bound 4.945
+   Tikhonov eps=0.04            L^f((s,0),(t,n)) = +0.7803   proof bound 7.305
+   polynomial filter eps=0.05   L^f((s,0),(t,n)) = +0.4847   proof bound 7.791
+forward  m=5 r=12 |V(G)|=30 |V(lay G)|=930 sweeps=100 off=4.2e-15 sigma_min=3.93e-04 sigma_max=6.90  Linv((s,0),(t,n))=1.000000  kappa=0.1366 theta=5.7e-04
+   truncated SVD                L^f((s,0),(t,n)) = +0.0867   proof bound 1.001
+   fuzzy threshold [z,2z)       L^f((s,0),(t,n)) = +0.0867   proof bound 2.472
+   Tikhonov eps=0.04            L^f((s,0),(t,n)) = +0.1574   proof bound 3.214
+   polynomial filter eps=0.05   L^f((s,0),(t,n)) = +0.1117   proof bound 3.431
+forward  m=6 r=14 |V(G)|=35 |V(lay G)|=1260 sweeps=100 off=2.6e-15 sigma_min=1.58e-04 sigma_max=7.41  Linv((s,0),(t,n))=1.000000  kappa=0.1175 theta=2.3e-04
+   truncated SVD                L^f((s,0),(t,n)) = +0.0720   proof bound 0.808
+   fuzzy threshold [z,2z)       L^f((s,0),(t,n)) = +0.0720   proof bound 2.166
+   Tikhonov eps=0.04            L^f((s,0),(t,n)) = +0.1007   proof bound 2.716
+   polynomial filter eps=0.05   L^f((s,0),(t,n)) = +0.0800   proof bound 2.905
+reversed m=4 r=4 |V(G)|=19 |V(lay G)|=380 sweeps=23 off=4.6e-16 sigma_min=2.88e-03 sigma_max=5.24  Linv((s,0),(t,n))=1.000000  kappa=1.0000 theta=3.2e-01
+   truncated SVD                L^f((s,0),(t,n)) = +0.2515   (no proof bound for this case)
+   fuzzy threshold [z,2z)       L^f((s,0),(t,n)) = +0.2515   (no proof bound for this case)
+   Tikhonov eps=0.04            L^f((s,0),(t,n)) = +0.7577   (no proof bound for this case)
+   polynomial filter eps=0.05   L^f((s,0),(t,n)) = +0.4179   (no proof bound for this case)
+reversed m=5 r=12 |V(G)|=30 |V(lay G)|=930 sweeps=100 off=2.4e-15 sigma_min=3.99e-04 sigma_max=6.90  Linv((s,0),(t,n))=1.000000  kappa=1.0000 theta=2.3e-01
+   truncated SVD                L^f((s,0),(t,n)) = +0.0889   (no proof bound for this case)
+   fuzzy threshold [z,2z)       L^f((s,0),(t,n)) = +0.0889   (no proof bound for this case)
+   Tikhonov eps=0.04            L^f((s,0),(t,n)) = +0.1125   (no proof bound for this case)
+   polynomial filter eps=0.05   L^f((s,0),(t,n)) = +0.0924   (no proof bound for this case)

@@ -112,9 +112,13 @@ promise problems are kept as promise problems (Section 2.4).
   of I − A (Definition 7.9: truncated SVD, a fuzzy threshold, Tikhonov regularization, or the
   polynomial filters that singular value transformations implement) gives an estimate of size
   at most √2·ε + O((1+C)n^(−1/2)) while N(s,t) = 1. So their method, and every spectral filter of
-  the counting Laplacian, needs both cone bounds. Proved in full; checked with an exact SVD on
-  graphs with 73 and 139 vertices (estimate ≈ 1/r). It does not exclude other quantum
-  algorithms.
+  the counting Laplacian, needs both cone bounds. Part (b) (added 7 December): the same holds
+  after the layering lay(G) that Apers and Edenhofer apply to make the graph acyclic, for the
+  entry ((s,0),(t,n)) they read. Proved in full for the forward promise; for the backward promise
+  (a) holds, and (b) holds when the layering is applied to the reversed graph; layering the
+  graph itself under the backward promise is only checked numerically. Checked with exact SVDs
+  on graphs with 73 and 139 vertices and on layered graphs with up to 1,260 vertices. It does not
+  exclude other quantum algorithms.
 - **Theorem 12.11 and Remark 12.12 (rooted leaf-budget recursion; added 5 December 2026).** The
   same recursion decides the rooted language RootFew_k, in particular Lange's ReachUL-complete
   language STCON_ru, in space $`O(\log M\cdot(1+\log(k\tau^++1)/\log\log M))`$, where
@@ -254,3 +258,6 @@ their recorded outputs are included.
   one only; added Section 12.6 (Proposition 12.13, Corollary 12.14: padding and the threshold
   between polylogarithmic and polynomial numbers of sources and sinks), sentences in the abstract
   and Section 1.2, and the check `verification/thresholds/svd_check.py`.
+- **7 December 2026, second update.** Proposition 7.10 now has part (b), for the layered graph of
+  Apers and Edenhofer, with the proof restructured around a general bound; check
+  `verification/thresholds/lay_svd.c`.
