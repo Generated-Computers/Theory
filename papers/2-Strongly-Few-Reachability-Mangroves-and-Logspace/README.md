@@ -98,8 +98,14 @@ promise problems are kept as promise problems (Section 2.4).
   polylogarithmically many sources or sinks is in $`\mathrm{L}`$. Without restriction this is a
   direct proof of $`\mathrm{DSPACE}(O(\log^2M/\log\log M))`$ that uses neither ReachUL nor
   Allender–Lange. Proved in full; it does not answer Allender's question, since a mangrove can have
-  linearly many sources and sinks. We have not found the dependence on $`k\lambda`$ in the
-  literature, but the search was short.
+  linearly many sources and sinks. **Prior work (literature check of 6 December 2026):** on inputs
+  that satisfy the walk bound, the space bound also follows from a remark at the end of the proof
+  of Allender–Lange's Theorem 2 (space O(r log n/log log n) when the unfolding of the reachable
+  cone has at most 2^r nodes), after contracting chains of outdegree-1 vertices; Remark 12.10
+  gives this derivation. We found that consequence stated nowhere. What the theorem adds is the
+  total form (inputs violating the bound are rejected in the same space), the time bound and a
+  self-contained proof. For planar and low-genus DAGs, logspace with up to 2^O(√log n) sources is
+  known without any walk bound (Stolee–Bourke–Vinodchandran; Stolee–Vinodchandran).
 - **Proposition 7.9 (one cone does not suffice; added 5 December 2026).** The two-cone algorithm of
   Apers and Edenhofer estimates an entry of the effective pseudoinverse of I − A. Under a bound
   on the walks from s alone, already with k = 1, this entry can be O(n^(−1/2)) while
@@ -111,7 +117,8 @@ promise problems are kept as promise problems (Section 2.4).
   $`\tau^+`$ is the number of sinks; under the promise the parameter is the number of sinks
   reachable from s. So STCON_ru with polylogarithmically many sinks is in L, and a BQL algorithm
   for STCON_ru (which would give ReachUL ⊆ BQL) only has to handle graphs with more sinks. The
-  graphs of Proposition 7.9 have one reachable sink. Proved in full.
+  graphs of Proposition 7.9 have one reachable sink. Proved in full. The promise case also follows
+  from the Allender–Lange remark in the same way; the total form is what the recursion adds.
 - **Theorem 1.15 (= Theorems 20.3, 20.4, 21.2, Proposition 21.5).** Level partition into
   $`\lfloor\log_2k\rfloor+1`$ path-convex mangroves (optimal), factorization into
   $`2\lfloor\log_2k\rfloor+1`$ mangrove factors, lower bound for the transitive tournament. Proved
@@ -226,3 +233,8 @@ their recorded outputs are included.
 - **5 December 2026, third update.** Added Section 12.5 (Theorem 12.11, Remark 12.12: the
   leaf-budget recursion for the rooted languages, including STCON_ru), a sentence in Section 1.3,
   and the check `verification/logspace/leafrec/test_rooted.py`.
+- **6 December 2026.** After a literature check, Remark 12.10, Remark 12.12 and Section 1.3 now
+  say that on inputs satisfying the walk bound the space bounds of Theorems 12.8 and 12.11 can be
+  derived from a remark of Allender and Lange, and that the new part is the total form; the
+  planar results of Stolee, Bourke and Vinodchandran and of Stolee and Vinodchandran are cited
+  there.
