@@ -41,8 +41,8 @@ In deterministic logspace, $`\mathrm{STCON}_{\mathrm{sf}}`$ is decidable in spac
 $`O(b+\log M)`$, where $`b`$ is the largest cyclomatic number of a block of the underlying
 undirected graph, in space $`O(k\lambda+\log M)`$ and in space
 $`O(\log M\cdot(1+\log(k\lambda+1)/\log\log M))`$, where $`\lambda`$ is the smaller of the
-numbers of sources and sinks, so in $`\mathrm{L}`$ when $`k\lambda`$ is polylogarithmic, and in
-space $`O((\gamma+1)\log M)`$, where $`\gamma`$ is the largest cycle
+numbers of sources and sinks, so in $`\mathrm{L}`$ when $`k\lambda`$ is polylogarithmic (while
+polynomially many sources and sinks are as hard as the general case), and in space $`O((\gamma+1)\log M)`$, where $`\gamma`$ is the largest cycle
 rank of a weak component. For mangroves ($`k=1`$) we show that reachability, path mass, parents in
 the hidden out-tree, ranking, unranking and cone listing are pairwise equivalent under
 promise-respecting logspace reductions, and that the total language is in $`\mathrm{L}`$ if and
@@ -106,19 +106,30 @@ promise problems are kept as promise problems (Section 2.4).
   total form (inputs violating the bound are rejected in the same space), the time bound and a
   self-contained proof. For planar and low-genus DAGs, logspace with up to 2^O(√log n) sources is
   known without any walk bound (Stolee–Bourke–Vinodchandran; Stolee–Vinodchandran).
-- **Proposition 7.9 (one cone does not suffice; added 5 December 2026).** The two-cone algorithm of
-  Apers and Edenhofer estimates an entry of the effective pseudoinverse of I − A. Under a bound
-  on the walks from s alone, already with k = 1, this entry can be O(n^(−1/2)) while
-  N(s,t) = 1, for every threshold ζ ≥ n^(−c). So their method needs both cone bounds, as they
-  suspected. Proved in full. It concerns this estimator only, not other quantum algorithms.
+- **Proposition 7.10 (one cone does not suffice; added 5 December, generalized 7 December 2026).**
+  The two-cone algorithm of Apers and Edenhofer estimates an entry of the effective pseudoinverse
+  of I − A. Under a bound on the walks from s alone, already with k = 1, every regularized inverse
+  of I − A (Definition 7.9: truncated SVD, a fuzzy threshold, Tikhonov regularization, or the
+  polynomial filters that singular value transformations implement) gives an estimate of size
+  at most √2·ε + O((1+C)n^(−1/2)) while N(s,t) = 1. So their method, and every spectral filter of
+  the counting Laplacian, needs both cone bounds. Proved in full; checked with an exact SVD on
+  graphs with 73 and 139 vertices (estimate ≈ 1/r). It does not exclude other quantum
+  algorithms.
 - **Theorem 12.11 and Remark 12.12 (rooted leaf-budget recursion; added 5 December 2026).** The
   same recursion decides the rooted language RootFew_k, in particular Lange's ReachUL-complete
   language STCON_ru, in space $`O(\log M\cdot(1+\log(k\tau^++1)/\log\log M))`$, where
   $`\tau^+`$ is the number of sinks; under the promise the parameter is the number of sinks
   reachable from s. So STCON_ru with polylogarithmically many sinks is in L, and a BQL algorithm
   for STCON_ru (which would give ReachUL ⊆ BQL) only has to handle graphs with more sinks. The
-  graphs of Proposition 7.9 have one reachable sink. Proved in full. The promise case also follows
+  graphs of Proposition 7.10 have one reachable sink. Proved in full. The promise case also follows
   from the Allender–Lange remark in the same way; the total form is what the recursion adds.
+- **Proposition 12.13 and Corollary 12.14 (the threshold; added 7 December 2026).** Padding with a
+  disjoint path reduces STCON_sf, STCON_1 and STCON_ru in logspace to their restrictions with at
+  most M^ε sources and sinks. So the number of sources and sinks separates two regimes:
+  polylogarithmically many gives L, polynomially many is as hard as the general problem. Any
+  bound o(log²M/log log M) for mangroves with at most M^ε sources or sinks would answer
+  Allender's question, and STCON_ru with at most M^ε sinks is ReachUL-complete. For
+  λ = 2^((log M)^θ), θ < 1, the space is O((log M)^(1+θ)/log log M). Proved in full.
 - **Theorem 1.15 (= Theorems 20.3, 20.4, 21.2, Proposition 21.5).** Level partition into
   $`\lfloor\log_2k\rfloor+1`$ path-convex mangroves (optimal), factorization into
   $`2\lfloor\log_2k\rfloor+1`$ mangrove factors, lower bound for the transitive tournament. Proved
@@ -238,3 +249,8 @@ their recorded outputs are included.
   derived from a remark of Allender and Lange, and that the new part is the total form; the
   planar results of Stolee, Bourke and Vinodchandran and of Stolee and Vinodchandran are cited
   there.
+- **7 December 2026.** Proposition 7.9 became Definition 7.9 (regularized inverses) and
+  Proposition 7.10, which now covers every regularized inverse of I − A instead of the truncated
+  one only; added Section 12.6 (Proposition 12.13, Corollary 12.14: padding and the threshold
+  between polylogarithmic and polynomial numbers of sources and sinks), sentences in the abstract
+  and Section 1.2, and the check `verification/thresholds/svd_check.py`.

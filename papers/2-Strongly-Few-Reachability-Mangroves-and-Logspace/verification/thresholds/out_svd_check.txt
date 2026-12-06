@@ -1,0 +1,10 @@
+m=10 r=40 n=73  sweeps=7 off=3.0e-16 recon=1.7e-14  sigma_min=1.70e-05 sigma_max=6.95  L^-1(s,t)=1.000000
+   truncated SVD                    L^f(s,t) = +0.0256   proof bound 0.2045   (eps=0.000, C=0.00)
+   fuzzy threshold [z,2z)           L^f(s,t) = +0.0256   proof bound 0.6509   (eps=0.000, C=2.00)
+   Tikhonov lambda=0.2z             L^f(s,t) = +0.0256   proof bound 0.8328   (eps=0.038, C=2.50)
+   polynomial (1-(1-x^2/Z^2)^D)/x   L^f(s,t) = +0.0256   proof bound 0.5288   (eps=0.050, C=1.10)
+m=12 r=100 n=139  sweeps=8 off=2.8e-16 recon=3.9e-14  sigma_min=1.72e-06 sigma_max=10.58  L^-1(s,t)=1.000000
+   truncated SVD                    L^f(s,t) = +0.0101   proof bound 0.1134   (eps=0.000, C=0.00)
+   fuzzy threshold [z,2z)           L^f(s,t) = +0.0101   proof bound 0.3966   (eps=0.000, C=2.00)
+   Tikhonov lambda=0.2z             L^f(s,t) = +0.0101   proof bound 0.5240   (eps=0.038, C=2.50)
+   polynomial (1-(1-x^2/Z^2)^D)/x   L^f(s,t) = +0.0101   proof bound 0.3415   (eps=0.050, C=1.10)
