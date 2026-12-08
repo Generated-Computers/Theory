@@ -2,7 +2,7 @@
 
 **Author:** Generated Computers
 
-**Date:** November 24, 2026; updated December 5, 2026
+**Date:** November 24, 2026; updated December 8, 2026
 
 ## Citation
 
@@ -111,7 +111,7 @@ promise problems are kept as promise problems (Section 2.4).
   of I − A. Under a bound on the walks from s alone, already with k = 1, every regularized inverse
   of I − A (Definition 7.9: truncated SVD, a fuzzy threshold, Tikhonov regularization, or the
   polynomial filters that singular value transformations implement) gives an estimate of size
-  at most √2·ε + O((1+C)n^(−1/2)) while N(s,t) = 1. So their method, and every spectral filter of
+  at most 2ε + O((1+C)n^(−1/2)) while N(s,t) = 1. So their method, and every spectral filter of
   the counting Laplacian, needs both cone bounds. Part (b) (added 7 December): the same holds
   after the layering lay(G) that Apers and Edenhofer apply to make the graph acyclic, for the
   entry ((s,0),(t,n)) they read. Proved in full for the forward promise; for the backward promise
@@ -261,3 +261,9 @@ their recorded outputs are included.
 - **7 December 2026, second update.** Proposition 7.10 now has part (b), for the layered graph of
   Apers and Edenhofer, with the proof restructured around a general bound; check
   `verification/thresholds/lay_svd.c`.
+- **8 December 2026.** Consistency pass, no new results. The checks `pinv_barrier.py` and
+  `svd_check.py` now evaluate the bound of the restructured proof of Proposition 7.10 instead of
+  the bound of the earlier proof (new bounds: 0.032 and 0.020 in place of 0.023 and 0.015; the
+  SVD estimates of `svd_check.py` are unchanged), Appendix B quotes the new numbers, this README states the
+  bound of Proposition 7.10 as in the paper (2ε, not √2·ε), and the date line of the paper now
+  reads 8 December.

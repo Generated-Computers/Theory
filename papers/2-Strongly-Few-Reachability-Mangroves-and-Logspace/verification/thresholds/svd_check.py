@@ -1,10 +1,12 @@
-"""Real-SVD check of the regularized-inverse barrier (Proposition 7.9), pure Python.
+"""Real-SVD check of the regularized-inverse barrier (Proposition 7.10(a)), pure Python.
 
 Graph G_{m,r}: arc s -> t; disjoint from s: w = x_0, m diamonds x_i -> a_i, b_i -> x_{i+1},
 arcs x_m -> c_j -> t (j < r).  N(s,v) <= 1 for all v, N(s,t) = 1.
 One-sided Jacobi SVD of L = I - A (accurate for tiny singular values); then
 L^f(s,t) = sum_j f(sigma_j) <e_s, v_j> <u_j, e_t> for several regularized inverses f, and the
-bound  eta + eta^2 + sqrt2*eps + sqrt2*C*(delta + sqrt(2/r))  of the proof.
+bound of the Claim in the proof, with |x| = |e_s + e_t| = sqrt 2 and kappa = 1 - u_t^2:
+  |L^f(s,t)| <= sqrt2 * (sqrt(kappa + 2 delta) + eps + C (delta + sqrt(kappa))).
+The bound is printed with the eps and C of each filter; it is not tight.
 """
 import math, random, sys
 
@@ -85,8 +87,8 @@ def run(m, r, zeta, seed=1):
             # and eps measured on [zeta, smax]
             eps = max(abs(x * f(x) - 1) for x in [z1 + (smax - z1) * k / 4000 for k in range(4001)])
         delta = 1 / (z1 * ylen)
-        eta = math.sqrt(max(0.0, 1 - (math.sqrt(ut2) - delta) ** 2))
-        bound = eta + eta * eta + math.sqrt(2) * eps + math.sqrt(2) * C * (delta + math.sqrt(1 - ut2))
+        kappa = 1 - ut2
+        bound = math.sqrt(2) * (min(1.0, math.sqrt(kappa + 2 * delta)) + eps + C * (delta + math.sqrt(kappa)))
         print('   %-32s L^f(s,t) = %+.4f   proof bound %.4f   (eps=%.3f, C=%.2f)' % (name, val, bound, eps, C))
 
 
