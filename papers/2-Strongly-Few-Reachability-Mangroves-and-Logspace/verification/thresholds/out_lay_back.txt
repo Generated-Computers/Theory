@@ -1,0 +1,178 @@
+m=4 r=4 n=|V(G)|=19 |V(lay H)|=380 sweeps=23 off=4.6e-16 sigma_min=2.88e-03 sigma_max=5.24 zeta=0.01 tau=0.1
+   L^-1((s_H,0),(t_H,n)) = 1.000000;  x = e_(s,n) + sum_l e_(s,l) + sum_mu e_(t,mu): error 0.0e+00
+   pairs of low rows with overlapping supports: 0
+   truncated SVD            M^f((s,n),(t,0)) = +0.25152  (direct +0.25152)  eps=0.000 C=0.00
+      |P e_(t,0)| vs sqrt(kappa0+2 delta0)         5.2673e-01 <= 1.7140e+00  ok
+      |phi| vs (1+eps)|P e| + C(delta0+sqrt kappa0) 5.2673e-01 <= 5.2673e-01  ok
+      t-layers 0..17: BBBBBBBBBBBBBBBBHH  (low 0, band 16, high 2)
+      |sum w'_mu| = 0.0000 = sqrt(sum kappa_mu) = 0.0000
+        low rows: |sum gamma<u,phi>| vs sum (1+eps+C)delta 0.0000e+00 <= 0.0000e+00  ok
+        low rest: |<sum w',phi>| vs sqrt(sum kappa)|phi| 0.0000e+00 <= 0.0000e+00  ok
+        band: |sum phi_(t,mu)| vs sqrt(#band)|phi| 2.5187e-01 <= 2.1069e+00  ok
+        high: |<q,phi>| vs eps|q||Pe| + (1+C)zeta|M^-1 q| 3.5222e-04 <= 2.3896e-01  ok
+      pieces: low rows +0.00000, low rest +0.00000, band +0.25187, high -0.00035; sum +0.25152 vs value +0.25152
+      bound of the proof for these numbers: 2.3459  (|q|=4.69, |M^-1 q|=23.90, |phi|=0.5267)
+   fuzzy threshold [z,2z)   M^f((s,n),(t,0)) = +0.25152  (direct +0.25152)  eps=0.000 C=2.00
+      |P e_(t,0)| vs sqrt(kappa0+2 delta0)         5.2213e-01 <= 1.2670e+00  ok
+      |phi| vs (1+eps)|P e| + C(delta0+sqrt kappa0) 5.2673e-01 <= 2.8990e+00  ok
+      t-layers 0..17: BBBBBBBBBBBBBBBBBH  (low 0, band 17, high 1)
+      |sum w'_mu| = 0.0000 = sqrt(sum kappa_mu) = 0.0000
+        low rows: |sum gamma<u,phi>| vs sum (1+eps+C)delta 0.0000e+00 <= 0.0000e+00  ok
+        low rest: |<sum w',phi>| vs sqrt(sum kappa)|phi| 0.0000e+00 <= 0.0000e+00  ok
+        band: |sum phi_(t,mu)| vs sqrt(#band)|phi| 2.5170e-01 <= 2.1718e+00  ok
+        high: |<q,phi>| vs eps|q||Pe| + (1+C)zeta|M^-1 q| 1.7438e-04 <= 1.3049e+00  ok
+      pieces: low rows +0.00000, low rest +0.00000, band +0.25170, high -0.00017; sum +0.25152 vs value +0.25152
+      bound of the proof for these numbers: 3.4767  (|q|=4.58, |M^-1 q|=21.75, |phi|=0.5267)
+   Tikhonov eps=0.04        M^f((s,n),(t,0)) = +0.75770  (direct +0.75770)  eps=0.040 C=2.50
+      |P e_(t,0)| vs sqrt(kappa0+2 delta0)         5.2673e-01 <= 1.7140e+00  ok
+      |phi| vs (1+eps)|P e| + C(delta0+sqrt kappa0) 9.5096e-01 <= 5.1846e+00  ok
+      t-layers 0..17: BBBBBBBBBBBBBBBBHH  (low 0, band 16, high 2)
+      |sum w'_mu| = 0.0000 = sqrt(sum kappa_mu) = 0.0000
+        low rows: |sum gamma<u,phi>| vs sum (1+eps+C)delta 0.0000e+00 <= 0.0000e+00  ok
+        low rest: |<sum w',phi>| vs sqrt(sum kappa)|phi| 0.0000e+00 <= 0.0000e+00  ok
+        band: |sum phi_(t,mu)| vs sqrt(#band)|phi| 7.5784e-01 <= 3.8039e+00  ok
+        high: |<q,phi>| vs eps|q||Pe| + (1+C)zeta|M^-1 q| 1.4103e-04 <= 9.3517e-01  ok
+      pieces: low rows +0.00000, low rest +0.00000, band +0.75784, high -0.00014; sum +0.75770 vs value +0.75770
+      bound of the proof for these numbers: 4.7390  (|q|=4.69, |M^-1 q|=23.90, |phi|=0.9510)
+   polynomial eps=0.05      M^f((s,n),(t,0)) = +0.41791  (direct +0.41791)  eps=0.050 C=2.73
+      |P e_(t,0)| vs sqrt(kappa0+2 delta0)         5.2673e-01 <= 1.7140e+00  ok
+      |phi| vs (1+eps)|P e| + C(delta0+sqrt kappa0) 9.1732e-01 <= 5.6180e+00  ok
+      t-layers 0..17: BBBBBBBBBBBBBBBBHH  (low 0, band 16, high 2)
+      |sum w'_mu| = 0.0000 = sqrt(sum kappa_mu) = 0.0000
+        low rows: |sum gamma<u,phi>| vs sum (1+eps+C)delta 0.0000e+00 <= 0.0000e+00  ok
+        low rest: |<sum w',phi>| vs sqrt(sum kappa)|phi| 0.0000e+00 <= 0.0000e+00  ok
+        band: |sum phi_(t,mu)| vs sqrt(#band)|phi| 4.1817e-01 <= 3.6693e+00  ok
+        high: |<q,phi>| vs eps|q||Pe| + (1+C)zeta|M^-1 q| 2.6414e-04 <= 1.0150e+00  ok
+      pieces: low rows +0.00000, low rest +0.00000, band +0.41817, high -0.00026; sum +0.41791 vs value +0.41791
+      bound of the proof for these numbers: 4.6843  (|q|=4.69, |M^-1 q|=23.90, |phi|=0.9173)
+   all inequalities hold
+m=5 r=12 n=|V(G)|=30 |V(lay H)|=930 sweeps=100 off=2.4e-15 sigma_min=3.99e-04 sigma_max=6.90 zeta=0.01 tau=0.5
+   L^-1((s_H,0),(t_H,n)) = 1.000000;  x = e_(s,n) + sum_l e_(s,l) + sum_mu e_(t,mu): error 0.0e+00
+   pairs of low rows with overlapping supports: 0
+   truncated SVD            M^f((s,n),(t,0)) = +0.08889  (direct +0.08889)  eps=0.000 C=0.00
+      |P e_(t,0)| vs sqrt(kappa0+2 delta0)         2.9767e-01 <= 7.6539e-01  ok
+      |phi| vs (1+eps)|P e| + C(delta0+sqrt kappa0) 2.9767e-01 <= 2.9767e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    3.3263e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 2.4861e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.8682e-05 <= 4.9723e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.0033e-06 <= 4.9723e-01  ok
+      t-layers 0..28: LLLLLLLLLLLLLLLLLLLLBBBBBHHHH  (low 20, band 5, high 4)
+      |sum w'_mu| = 1.3312 = sqrt(sum kappa_mu) = 1.3312
+        low rows: |sum gamma<u,phi>| vs sum (1+eps+C)delta 1.0033e-03 <= 5.4695e+00  ok
+        low rest: |<sum w',phi>| vs sqrt(sum kappa)|phi| 8.8593e-02 <= 3.9625e-01  ok
+        band: |sum phi_(t,mu)| vs sqrt(#band)|phi| 6.4060e-04 <= 6.6561e-01  ok
+        high: |<q,phi>| vs eps|q||Pe| + (1+C)zeta|M^-1 q| 6.8235e-05 <= 7.8326e-01  ok
+      pieces: low rows +0.00100, low rest +0.08859, band -0.00064, high -0.00007; sum +0.08889 vs value +0.08889
+      bound of the proof for these numbers: 7.3146  (|q|=5.92, |M^-1 q|=78.33, |phi|=0.2977)
+   fuzzy threshold [z,2z)   M^f((s,n),(t,0)) = +0.08889  (direct +0.08889)  eps=0.000 C=2.00
+      |P e_(t,0)| vs sqrt(kappa0+2 delta0)         2.9762e-01 <= 5.8070e-01  ok
+      |phi| vs (1+eps)|P e| + C(delta0+sqrt kappa0) 2.9767e-01 <= 1.1416e+00  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    3.3263e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.7881e-05 <= 3.7292e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.8682e-05 <= 7.4584e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    5.0033e-06 <= 7.4584e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.2026e-05 <= 1.4917e+00  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    7.0611e-05 <= 1.4917e+00  ok
+      t-layers 0..28: LLLLLLLLLLLLLLLLLLLLLLBBBBBHH  (low 22, band 5, high 2)
+      |sum w'_mu| = 1.3961 = sqrt(sum kappa_mu) = 1.3961
+        low rows: |sum gamma<u,phi>| vs sum (1+eps+C)delta 9.1484e-04 <= 1.1188e+01  ok
+        low rest: |<sum w',phi>| vs sqrt(sum kappa)|phi| 8.8592e-02 <= 4.1557e-01  ok
+        band: |sum phi_(t,mu)| vs sqrt(#band)|phi| 6.0683e-04 <= 6.6561e-01  ok
+        high: |<q,phi>| vs eps|q||Pe| + (1+C)zeta|M^-1 q| 1.3433e-05 <= 2.3168e+00  ok
+      pieces: low rows +0.00091, low rest +0.08859, band -0.00061, high -0.00001; sum +0.08889 vs value +0.08889
+      bound of the proof for these numbers: 14.5857  (|q|=5.74, |M^-1 q|=38.61, |phi|=0.2977)
+   Tikhonov eps=0.04        M^f((s,n),(t,0)) = +0.11250  (direct +0.11250)  eps=0.040 C=2.50
+      |P e_(t,0)| vs sqrt(kappa0+2 delta0)         2.9767e-01 <= 7.6539e-01  ok
+      |phi| vs (1+eps)|P e| + C(delta0+sqrt kappa0) 5.0268e-01 <= 1.6753e+00  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    3.9579e-01 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.0418e-02 <= 8.8009e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    1.1227e-02 <= 1.7602e+00  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    6.0048e-03 <= 1.7602e+00  ok
+      t-layers 0..28: LLLLLLLLLLLLLLLLLLLLBBBBBHHHH  (low 20, band 5, high 4)
+      |sum w'_mu| = 1.3312 = sqrt(sum kappa_mu) = 1.3312
+        low rows: |sum gamma<u,phi>| vs sum (1+eps+C)delta 3.0028e-02 <= 1.9362e+01  ok
+        low rest: |<sum w',phi>| vs sqrt(sum kappa)|phi| 8.8583e-02 <= 6.6916e-01  ok
+        band: |sum phi_(t,mu)| vs sqrt(#band)|phi| 5.9239e-03 <= 1.1240e+00  ok
+        high: |<q,phi>| vs eps|q||Pe| + (1+C)zeta|M^-1 q| 1.8436e-04 <= 2.8119e+00  ok
+      pieces: low rows +0.03003, low rest +0.08858, band -0.00592, high -0.00018; sum +0.11250 vs value +0.11250
+      bound of the proof for these numbers: 23.9670  (|q|=5.92, |M^-1 q|=78.33, |phi|=0.5027)
+   polynomial eps=0.05      M^f((s,n),(t,0)) = +0.09243  (direct +0.09243)  eps=0.050 C=2.73
+      |P e_(t,0)| vs sqrt(kappa0+2 delta0)         2.9767e-01 <= 7.6539e-01  ok
+      |phi| vs (1+eps)|P e| + C(delta0+sqrt kappa0) 3.0894e-01 <= 1.8043e+00  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    8.0294e-02 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    4.1395e-03 <= 9.3996e-01  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    2.4211e-03 <= 1.8799e+00  ok
+        low: |<u_mu,phi>| vs (1+eps+C) delta_mu    1.4231e-03 <= 1.8799e+00  ok
+      t-layers 0..28: LLLLLLLLLLLLLLLLLLLLBBBBBHHHH  (low 20, band 5, high 4)
+      |sum w'_mu| = 1.3312 = sqrt(sum kappa_mu) = 1.3312
+        low rows: |sum gamma<u,phi>| vs sum (1+eps+C)delta 5.8028e-03 <= 2.0679e+01  ok
+        low rest: |<sum w',phi>| vs sqrt(sum kappa)|phi| 8.8592e-02 <= 4.1125e-01  ok
+        band: |sum phi_(t,mu)| vs sqrt(#band)|phi| 1.8979e-03 <= 6.9082e-01  ok
+        high: |<q,phi>| vs eps|q||Pe| + (1+C)zeta|M^-1 q| 6.9438e-05 <= 3.0103e+00  ok
+      pieces: low rows +0.00580, low rest +0.08859, band -0.00190, high -0.00007; sum +0.09243 vs value +0.09243
+      bound of the proof for these numbers: 24.7915  (|q|=5.92, |M^-1 q|=78.33, |phi|=0.3089)
+   all inequalities hold

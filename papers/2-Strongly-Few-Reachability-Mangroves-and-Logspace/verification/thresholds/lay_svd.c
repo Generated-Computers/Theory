@@ -88,8 +88,8 @@ int main(int argc, char **argv) {
     if (k == 2) { eps = epsT; C = 1 / (2 * sqrt(epsT)); }
     if (k == 3) { eps = epsP; C = sqrt(log(1 / epsP)) + 1; }
     double delta = theta / z1, eta = sqrt(kappa + 2 * delta);
-    double bound = 2 * (eta + eps + C * (delta + sqrt(kappa)));
-    if (rev) printf("   %-28s L^f((s,0),(t,n)) = %+.4f   (no proof bound for this case)\n", names[k], val);
+    double bound = 2 * ((1 + eps) * eta + C * (delta + sqrt(kappa)));   /* Claims 1 and 2 */
+    if (rev) printf("   %-28s L^f((s,0),(t,n)) = %+.4f   (part (c); its bound is checked by lay_back.c)\n", names[k], val);
     else printf("   %-28s L^f((s,0),(t,n)) = %+.4f   proof bound %.3f\n", names[k], val, bound);
   }
   return 0;

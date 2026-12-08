@@ -106,19 +106,22 @@ promise problems are kept as promise problems (Section 2.4).
   total form (inputs violating the bound are rejected in the same space), the time bound and a
   self-contained proof. For planar and low-genus DAGs, logspace with up to 2^O(√log n) sources is
   known without any walk bound (Stolee–Bourke–Vinodchandran; Stolee–Vinodchandran).
-- **Proposition 7.10 (one cone does not suffice; added 5 December, generalized 7 December 2026).**
+- **Proposition 7.10 (one cone does not suffice; added 5 December, generalized 7 and 8 December 2026).**
   The two-cone algorithm of Apers and Edenhofer estimates an entry of the effective pseudoinverse
   of I − A. Under a bound on the walks from s alone, already with k = 1, every regularized inverse
   of I − A (Definition 7.9: truncated SVD, a fuzzy threshold, Tikhonov regularization, or the
   polynomial filters that singular value transformations implement) gives an estimate of size
-  at most 2ε + O((1+C)n^(−1/2)) while N(s,t) = 1. So their method, and every spectral filter of
+  at most K(1+ε+C)n^(−1/2) while N(s,t) = 1. So their method, and every spectral filter of
   the counting Laplacian, needs both cone bounds. Part (b) (added 7 December): the same holds
   after the layering lay(G) that Apers and Edenhofer apply to make the graph acyclic, for the
-  entry ((s,0),(t,n)) they read. Proved in full for the forward promise; for the backward promise
-  (a) holds, and (b) holds when the layering is applied to the reversed graph; layering the
-  graph itself under the backward promise is only checked numerically. Checked with exact SVDs
-  on graphs with 73 and 139 vertices and on layered graphs with up to 1,260 vertices. It does not
-  exclude other quantum algorithms.
+  entry ((s,0),(t,n)) they read. Part (c) (added 8 December): under a bound on the walks into t
+  alone, (a) holds as well, and after the layering, for thresholds ζ ≤ n^(−2) (which includes
+  theirs), the estimate is at most 4ε + K(1+ε+C)√(log n/n). The layering is not symmetric, and
+  (c) needs its own argument: the walk counts into (t,n) are split by layer into near-null
+  directions, directions where the filter acts almost as the identity, and O(log n) layers in
+  between. Proved in full. Checked with exact SVDs on graphs with 73 and 139 vertices and on
+  layered graphs with up to 1,260 vertices, and every inequality of the proof of (c) on layered
+  graphs with 380 and 930 vertices. It does not exclude other quantum algorithms.
 - **Theorem 12.11 and Remark 12.12 (rooted leaf-budget recursion; added 5 December 2026).** The
   same recursion decides the rooted language RootFew_k, in particular Lange's ReachUL-complete
   language STCON_ru, in space $`O(\log M\cdot(1+\log(k\tau^++1)/\log\log M))`$, where
@@ -267,3 +270,10 @@ their recorded outputs are included.
   SVD estimates of `svd_check.py` are unchanged), Appendix B quotes the new numbers, this README states the
   bound of Proposition 7.10 as in the paper (2ε, not √2·ε), and the date line of the paper now
   reads 8 December.
+- **8 December 2026, second update.** Proposition 7.10 has a new part (c): the barrier under the
+  backward promise after the layering of Apers and Edenhofer, which was only checked numerically
+  before; check `verification/thresholds/lay_back.c`. The proof now consists of three general
+  claims. Claim 1 bounds the filter applied to e_b by (1+ε)‖Pe_b‖ + C(δ+√κ) instead of adding ε,
+  so parts (a) and (b) lose their additive term 2ε: the bounds are K(1+ε+C)n^(−1/2). The checks
+  `svd_check.py` and `lay_svd.c` evaluate the sharper bound. The introduction (Section 1.2) and
+  Appendix B are updated; no other statement changed.

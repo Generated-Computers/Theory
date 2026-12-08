@@ -3,7 +3,7 @@
 Graph G_{m,r}: arc s -> t; outside the forward cone of s, w -> (m diamonds) -> z,
 z -> c_1..c_r -> t.  Rooted promise: N(s,v) <= 1 for all v.  Let y = row w of L^{-1}
 (walk counts from w), u = y/|y|.  Then |L^T u| = 1/|y|, so delta = 1/(zeta |y|), and the
-Claim in the proof of Proposition 7.10(a), with eps = C = 0 for the truncated inverse and
+Claims 1 and 2 in the proof of Proposition 7.10(a), with eps = C = 0 for the truncated inverse and
 x = e_s + e_t, |x| = sqrt 2, gives
   L^+_zeta(s,t) <= sqrt2 * sqrt(kappa + 2 delta),  kappa = 1 - u_t^2,
 while L^{-1}(s,t) = N(s,t) = 1.  Exact integer counts, no linear algebra needed.
