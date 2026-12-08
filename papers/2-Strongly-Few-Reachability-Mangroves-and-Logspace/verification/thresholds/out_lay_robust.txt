@@ -1,0 +1,32 @@
+yes m=4 r=4 |V(G)|=21 |V(lay)|=462 sweeps=27
+   zeta=1e-01 dropped= 23  truncated entry +0.028771
+   zeta=3e-02 dropped= 16  truncated entry +0.045728
+   zeta=1e-02 dropped= 11  truncated entry +0.080073
+   zeta=3e-03 dropped=  1  truncated entry +0.080073
+   zeta=1e-03 dropped=  0  truncated entry +1.000000
+   zeta=3e-04 dropped=  0  truncated entry +1.000000
+   zeta=1e-04 dropped=  0  truncated entry +1.000000
+no  m=4 r=4 |V(G)|=21 |V(lay)|=462 sweeps=25
+   zeta=1e-01 dropped= 23  truncated entry +0.000000
+   zeta=3e-02 dropped= 16  truncated entry +0.000000
+   zeta=1e-02 dropped= 11  truncated entry +0.000000
+   zeta=3e-03 dropped=  1  truncated entry +0.000000
+   zeta=1e-03 dropped=  0  truncated entry +0.000000
+   zeta=3e-04 dropped=  0  truncated entry +0.000000
+   zeta=1e-04 dropped=  0  truncated entry +0.000000
+yes m=5 r=6 |V(G)|=28 |V(lay)|=812 sweeps=33
+   zeta=1e-01 dropped= 33  truncated entry +0.023468
+   zeta=3e-02 dropped= 26  truncated entry +0.034376
+   zeta=1e-02 dropped= 20  truncated entry +0.052900
+   zeta=3e-03 dropped=  1  truncated entry +0.056679
+   zeta=1e-03 dropped=  1  truncated entry +0.056679
+   zeta=3e-04 dropped=  0  truncated entry +1.000000
+   zeta=1e-04 dropped=  0  truncated entry +1.000000
+no  m=5 r=6 |V(G)|=28 |V(lay)|=812 sweeps=36
+   zeta=1e-01 dropped= 33  truncated entry +0.000000
+   zeta=3e-02 dropped= 26  truncated entry +0.000000
+   zeta=1e-02 dropped= 20  truncated entry +0.000000
+   zeta=3e-03 dropped=  1  truncated entry +0.000000
+   zeta=1e-03 dropped=  1  truncated entry +0.000000
+   zeta=3e-04 dropped=  0  truncated entry +0.000000
+   zeta=1e-04 dropped=  0  truncated entry +0.000000

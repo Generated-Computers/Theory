@@ -1,0 +1,65 @@
+m=8 r=8 n=41  identity |y|^2 - y_t<x,y> = -1  |R|_F^2 = 50.000 <= n+r+3 = 52  sigma_2 = 0.468 >= 1/|R|_F = 0.141
+    sigma_min = 3.09e-04 <= theta = 4.37e-04   eta = 3.09e-04 <= |R|_F theta = 3.09e-03   (sweeps 7, off 2e-16)
+    zeta=0.1    truncated SVD            G1: -3.314e-06  bound 6.177e-03   G0: +0.0e+00  ok
+    zeta=0.1    Tikhonov eps=0.04        G1: +2.351e-04  bound 6.265e-02   G0: +0.0e+00  ok
+    zeta=0.1    polynomial eps=1e-3      G1: +6.256e-05  bound 3.877e-02   G0: +0.0e+00  ok
+    zeta=0.1    graph of Prop. 7.10(a), truncated: +0.1351  ((r+2)/(r^2+r+2) = 0.1351)
+    zeta=0.01   truncated SVD            G1: -3.314e-06  bound 6.177e-03   G0: +0.0e+00  ok
+    zeta=0.01   fuzzy threshold [z,2z)   G1: -3.314e-06  bound 9.352e-02   G0: +0.0e+00  ok
+    zeta=0.01   Tikhonov eps=0.04        G1: +2.328e-02  bound 2.592e-01   G0: +0.0e+00  ok
+    zeta=0.01   polynomial eps=1e-3      G1: +6.563e-03  bound 3.240e-01   G0: +0.0e+00  ok
+    zeta=0.01   graph of Prop. 7.10(a), truncated: +0.1351  ((r+2)/(r^2+r+2) = 0.1351)
+    zeta=0.001  truncated SVD            G1: -3.314e-06  bound 6.177e-03   G0: +0.0e+00  ok
+    zeta=0.001  fuzzy threshold [z,2z)   G1: -3.314e-06  bound 8.796e-01   G0: +0.0e+00  ok
+    zeta=0.001  Tikhonov eps=0.04        G1: +7.045e-01  bound 2.224e+00   G0: +0.0e+00  ok
+    zeta=0.001  polynomial eps=1e-3      G1: +4.825e-01  bound 3.176e+00   G0: +0.0e+00  ok
+    zeta=0.001  graph of Prop. 7.10(a), truncated: +0.1351  ((r+2)/(r^2+r+2) = 0.1351)
+m=10 r=10 n=51  identity |y|^2 - y_t<x,y> = -1  |R|_F^2 = 62.000 <= n+r+3 = 64  sigma_2 = 0.450 >= 1/|R|_F = 0.127
+    sigma_min = 6.30e-05 <= theta = 8.91e-05   eta = 6.30e-05 <= |R|_F theta = 7.02e-04   (sweeps 7, off 2e-16)
+    zeta=0.1    truncated SVD            G1: -1.701e-07  bound 1.404e-03   G0: +0.0e+00  ok
+    zeta=0.1    Tikhonov eps=0.04        G1: +9.771e-06  bound 3.732e-02   G0: +0.0e+00  ok
+    zeta=0.1    polynomial eps=1e-3      G1: +2.575e-06  bound 8.691e-03   G0: +0.0e+00  ok
+    zeta=0.1    graph of Prop. 7.10(a), truncated: +0.1071  ((r+2)/(r^2+r+2) = 0.1071)
+    zeta=0.01   truncated SVD            G1: -1.701e-07  bound 1.404e-03   G0: +0.0e+00  ok
+    zeta=0.01   fuzzy threshold [z,2z)   G1: -1.701e-07  bound 1.923e-02   G0: +0.0e+00  ok
+    zeta=0.01   Tikhonov eps=0.04        G1: +9.923e-04  bound 7.744e-02   G0: +0.0e+00  ok
+    zeta=0.01   polynomial eps=1e-3      G1: +2.743e-04  bound 6.691e-02   G0: +0.0e+00  ok
+    zeta=0.01   graph of Prop. 7.10(a), truncated: +0.1071  ((r+2)/(r^2+r+2) = 0.1071)
+    zeta=0.001  truncated SVD            G1: -1.701e-07  bound 1.404e-03   G0: +0.0e+00  ok
+    zeta=0.001  fuzzy threshold [z,2z)   G1: -1.701e-07  bound 1.797e-01   G0: +0.0e+00  ok
+    zeta=0.001  Tikhonov eps=0.04        G1: +9.036e-02  bound 4.786e-01   G0: +0.0e+00  ok
+    zeta=0.001  polynomial eps=1e-3      G1: +2.708e-02  bound 6.491e-01   G0: +0.0e+00  ok
+    zeta=0.001  graph of Prop. 7.10(a), truncated: +0.1071  ((r+2)/(r^2+r+2) = 0.1071)
+m=12 r=12 n=61  identity |y|^2 - y_t<x,y> = -1  |R|_F^2 = 74.000 <= n+r+3 = 76  sigma_2 = 0.440 >= 1/|R|_F = 0.116
+    sigma_min = 1.33e-05 <= theta = 1.88e-05   eta = 1.33e-05 <= |R|_F theta = 1.62e-04   (sweeps 7, off 3e-16)
+    zeta=0.1    truncated SVD            G1: -9.018e-09  bound 3.241e-04   G0: +0.0e+00  ok
+    zeta=0.1    Tikhonov eps=0.04        G1: +4.384e-07  bound 3.035e-02   G0: +0.0e+00  ok
+    zeta=0.1    polynomial eps=1e-3      G1: +1.135e-07  bound 2.447e-03   G0: +0.0e+00  ok
+    zeta=0.1    graph of Prop. 7.10(a), truncated: +0.0886  ((r+2)/(r^2+r+2) = 0.0886)
+    zeta=0.01   truncated SVD            G1: -9.018e-09  bound 3.241e-04   G0: +0.0e+00  ok
+    zeta=0.01   fuzzy threshold [z,2z)   G1: -9.018e-09  bound 4.091e-03   G0: +0.0e+00  ok
+    zeta=0.01   Tikhonov eps=0.04        G1: +4.434e-05  bound 3.883e-02   G0: +0.0e+00  ok
+    zeta=0.01   polynomial eps=1e-3      G1: +1.224e-05  bound 1.475e-02   G0: +0.0e+00  ok
+    zeta=0.01   graph of Prop. 7.10(a), truncated: +0.0886  ((r+2)/(r^2+r+2) = 0.0886)
+    zeta=0.001  truncated SVD            G1: -9.018e-09  bound 3.241e-04   G0: +0.0e+00  ok
+    zeta=0.001  fuzzy threshold [z,2z)   G1: -9.018e-09  bound 3.800e-02   G0: +0.0e+00  ok
+    zeta=0.001  Tikhonov eps=0.04        G1: +4.415e-03  bound 1.236e-01   G0: +0.0e+00  ok
+    zeta=0.001  polynomial eps=1e-3      G1: +1.225e-03  bound 1.378e-01   G0: +0.0e+00  ok
+    zeta=0.001  graph of Prop. 7.10(a), truncated: +0.0886  ((r+2)/(r^2+r+2) = 0.0886)
+m=12 r=20 n=77  identity |y|^2 - y_t<x,y> = -1  |R|_F^2 = 98.000 <= n+r+3 = 100  sigma_2 = 0.440 >= 1/|R|_F = 0.101
+    sigma_min = 8.23e-06 <= theta = 1.16e-05   eta = 8.23e-06 <= |R|_F theta = 1.15e-04   (sweeps 8, off 2e-16)
+    zeta=0.1    truncated SVD            G1: -3.448e-09  bound 2.304e-04   G0: +0.0e+00  ok
+    zeta=0.1    Tikhonov eps=0.04        G1: +1.674e-07  bound 2.401e-02   G0: +0.0e+00  ok
+    zeta=0.1    polynomial eps=1e-3      G1: +4.334e-08  bound 1.678e-03   G0: +0.0e+00  ok
+    zeta=0.1    graph of Prop. 7.10(a), truncated: +0.0521  ((r+2)/(r^2+r+2) = 0.0521)
+    zeta=0.01   truncated SVD            G1: -3.448e-09  bound 2.304e-04   G0: +0.0e+00  ok
+    zeta=0.01   fuzzy threshold [z,2z)   G1: -3.448e-09  bound 2.558e-03   G0: +0.0e+00  ok
+    zeta=0.01   Tikhonov eps=0.04        G1: +1.693e-05  bound 2.925e-02   G0: +0.0e+00  ok
+    zeta=0.01   polynomial eps=1e-3      G1: +4.675e-06  bound 9.280e-03   G0: +0.0e+00  ok
+    zeta=0.01   graph of Prop. 7.10(a), truncated: +0.0521  ((r+2)/(r^2+r+2) = 0.0521)
+    zeta=0.001  truncated SVD            G1: -3.448e-09  bound 2.304e-04   G0: +0.0e+00  ok
+    zeta=0.001  fuzzy threshold [z,2z)   G1: -3.448e-09  bound 2.351e-02   G0: +0.0e+00  ok
+    zeta=0.001  Tikhonov eps=0.04        G1: +1.690e-03  bound 8.163e-02   G0: +0.0e+00  ok
+    zeta=0.001  polynomial eps=1e-3      G1: +4.678e-04  bound 8.529e-02   G0: +0.0e+00  ok
+    zeta=0.001  graph of Prop. 7.10(a), truncated: +0.0521  ((r+2)/(r^2+r+2) = 0.0521)
+all inequalities hold

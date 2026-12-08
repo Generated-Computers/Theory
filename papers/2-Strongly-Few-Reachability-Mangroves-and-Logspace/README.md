@@ -2,7 +2,7 @@
 
 **Author:** Generated Computers
 
-**Date:** November 24, 2026; updated December 8, 2026
+**Date:** November 24, 2026; updated December 9, 2026
 
 ## Citation
 
@@ -122,6 +122,22 @@ promise problems are kept as promise problems (Section 2.4).
   between. Proved in full. Checked with exact SVDs on graphs with 73 and 139 vertices and on
   layered graphs with up to 1,260 vertices, and every inequality of the proof of (c) on layered
   graphs with 380 and 930 vertices. It does not exclude other quantum algorithms.
+- **Proposition 7.11 (the estimate carries no information; added 9 December 2026).** A pair of
+  graphs G1, G0 on n vertices, both with N(s,v) ≤ 1 for all v, with N(s,t) = 1 in G1 and 0 in G0,
+  such that for every threshold ζ in [n^(−a), (2n)^(−1/2)] (which includes that of Apers and
+  Edenhofer) and every (ζ,ε,C)-regularized inverse the entries (s,t) differ by at most
+  7εn^(−1/2) + (1+ε+C)2^(−n/6); the entry on G0 is exactly 0. For the effective pseudoinverse
+  itself the difference is 2^(−Ω(n)), so no estimate of this entry to polynomial precision, at
+  one threshold or several, followed by any decision rule, decides reachability under a one-sided
+  promise. The same holds under the backward promise. The proof: L⁻¹ is a rank-one matrix plus a
+  matrix of norm at most √(2n), so I − A has a single exponentially small singular value, and an
+  exact identity between walk counts, ‖y‖² − y_t⟨x,y⟩ = −1, makes the dropped part of
+  L⁻¹(s,t) = 1 equal to 1 up to 4^(−m). Proposition 7.10(a) only gave O(n^(−1/2)); on its graph
+  the estimate is about 1/r, which a threshold of order 1/n could separate from 0. Proved in full;
+  checked with exact SVDs on graphs with 41 to 77 vertices (`robust_barrier.py`). The cancellation
+  does not survive the layering of Apers and Edenhofer (numerically the layered estimate is of
+  order 1/n and depends on ζ, `lay_robust.c`); after the layering only the polynomial bounds of
+  Proposition 7.10(b),(c) are proved, and Problem 36.4 asks for more.
 - **Theorem 12.11 and Remark 12.12 (rooted leaf-budget recursion; added 5 December 2026).** The
   same recursion decides the rooted language RootFew_k, in particular Lange's ReachUL-complete
   language STCON_ru, in space $`O(\log M\cdot(1+\log(k\tau^++1)/\log\log M))`$, where
@@ -277,3 +293,11 @@ their recorded outputs are included.
   so parts (a) and (b) lose their additive term 2ε: the bounds are K(1+ε+C)n^(−1/2). The checks
   `svd_check.py` and `lay_svd.c` evaluate the sharper bound. The introduction (Section 1.2) and
   Appendix B are updated; no other statement changed.
+- **9 December 2026.** Added Proposition 7.11 (the estimate carries no information): for the
+  matrix I − A of the input graph, a yes-instance and a no-instance under the forward (or
+  backward) promise on which every regularized inverse gives entries that differ by at most
+  7εn^(−1/2) + (1+ε+C)2^(−n/6), and by 2^(−Ω(n)) for the effective pseudoinverse; this replaces
+  "rounding fails" by "no decision rule on the estimate works". Added Problem 36.4 (the same
+  question after the layering; the later problems of Section 36 move up by one), checks
+  `verification/thresholds/robust_barrier.py` and `lay_robust.c`, two items in Appendix B, a
+  paragraph in Section 1.2, and a mention in Remark 12.12. No other statement changed.
