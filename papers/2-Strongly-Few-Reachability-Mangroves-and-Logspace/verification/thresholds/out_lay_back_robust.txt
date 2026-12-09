@@ -1,0 +1,432 @@
+$ ./lay_back_robust 4 4
+m=4 r=4 n=|V(G)|=21 |V(lay)|=462 D=10
+ G1 (yes) instance: sweeps=23 off=4.4e-15 sigma_min=2.526e-03 sigma_max=5.555  M^{-1}((s,n),(t,0)) = 1.000000 (walks 1)
+      promise: max walks from (s,n) = 1;  |x|^2 = 81 (4n-3 = 81)
+      Y = row (x_0,10): |Y|^2 = 6143 = (r^2+2r)4^m-1 = 6143, Y_(t,0) = 64 = r2^m, <x,Y> = 96 = (r+2)2^m = 96
+      identity beta<x,Y> - |Y|^2 = 1 (should be 1)
+      <x,w> = -theta^2                               -1.6278691193e-04 = -1.6278691193e-04  ok
+      |w|^2 = 1 - beta^2/|y|^2                       3.3322480873e-01 = 3.3322480873e-01  ok
+      |w|^2 <= 2/(r+2)                               3.3322e-01 <= 3.3333e-01  ok
+      |Nw|^2 = 2 sum_v phi(v)^2 + 2 theta^4          6.6254151258e-01 = 6.6254151258e-01  ok
+      |Nw|^2 <= 4/r + 2 theta^4                      6.6254e-01 <= 1.0000e+00  ok
+      max_j |<u_j,w> - sigma_j<v_j,Nw>| = 3.2e-14
+   truncated SVD           zeta=0.3   M^f = -3.264e-03 (direct -3.264e-03)  [z1=0.3 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -3.2640850305e-03 = -3.2640850305e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               6.9737e-01 <= 3.3333e+00  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               5.3756e-05 <= 3.1255e-01  ok
+      large sigma: |T3| vs eps|x||w|                 8.3543e-19 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          3.0475e-03 <= 2.1977e+00  ok
+      |M^f| vs bound of the proof                    3.2641e-03 <= 2.5104e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         2.1977e+00 <= 3.0000e+00  ok
+   fuzzy threshold [z,2z)  zeta=0.3   M^f = -1.704e-03 (direct -1.704e-03)  [z1=0.6 eps=0.000 C=2.00]
+      sum of the four terms = entry                  -1.7035176461e-03 = -1.7035176461e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               6.2653e-01 <= 5.0000e+00  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.2835e-05 <= 4.6883e-01  ok
+      large sigma: |T3| vs eps|x||w|                 1.3130e-19 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.5736e-03 <= 1.3186e+01  ok
+      |M^f| vs bound of the proof                    1.7035e-03 <= 1.3655e+01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.3186e+01 <= 1.8000e+01  ok
+   Tikhonov eps=0.04       zeta=0.3   M^f = -1.012e-02 (direct -1.012e-02)  [z1=0.3 eps=0.040 C=2.50]
+      sum of the four terms = entry                  -1.0117818136e-02 = -1.0117818136e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.9745e+00 <= 1.1800e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.7260e-03 <= 1.1064e+00  ok
+      large sigma: |T3| vs eps|x||w|                 3.5837e-05 <= 2.0781e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.1717e-02 <= 7.6920e+00  ok
+      |M^f| vs bound of the proof                    1.0118e-02 <= 9.0064e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         7.8998e+00 <= 1.0780e+01  ok
+   polynomial eps=0.05     zeta=0.3   M^f = +9.001e-04 (direct +9.001e-04)  [z1=0.3 eps=0.048 C=1.11]
+      sum of the four terms = entry                  9.0014961950e-04 = 9.0014961950e-04  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.6894e-01 <= 7.1789e+00  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.8783e-05 <= 6.7313e-01  ok
+      large sigma: |T3| vs eps|x||w|                 6.7949e-06 <= 2.5136e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.0309e-03 <= 4.6268e+00  ok
+      |M^f| vs bound of the proof                    9.0015e-04 <= 5.5515e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         4.8782e+00 <= 6.6545e+00  ok
+   truncated SVD           zeta=0.1   M^f = -4.771e-02 (direct -4.771e-02)  [z1=0.1 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -4.7706767024e-02 = -4.7706767024e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.8134e-01 <= 1.0000e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               2.5822e-04 <= 9.3765e-01  ok
+      large sigma: |T3| vs eps|x||w|                 2.8917e-18 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          4.7286e-02 <= 7.3257e-01  ok
+      |M^f| vs bound of the proof                    4.7707e-02 <= 1.6704e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         7.3257e-01 <= 1.0000e+00  ok
+   fuzzy threshold [z,2z)  zeta=0.1   M^f = +1.707e-02 (direct +1.707e-02)  [z1=0.2 eps=0.000 C=2.00]
+      sum of the four terms = entry                  1.7070200671e-02 = 1.7070200671e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.2289e-01 <= 1.5000e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               6.2239e-04 <= 1.4065e+00  ok
+      large sigma: |T3| vs eps|x||w|                 8.3543e-19 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.7855e-02 <= 4.3954e+00  ok
+      |M^f| vs bound of the proof                    1.7070e-02 <= 5.8021e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         4.3954e+00 <= 6.0000e+00  ok
+   Tikhonov eps=0.04       zeta=0.1   M^f = +5.173e-03 (direct +5.173e-03)  [z1=0.1 eps=0.040 C=2.50]
+      sum of the four terms = entry                  5.1729548894e-03 = 5.1729548894e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.2910e+01 <= 3.5400e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.1537e-02 <= 3.3193e+00  ok
+      large sigma: |T3| vs eps|x||w|                 1.7496e-03 <= 2.0781e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          7.9509e-03 <= 2.5640e+00  ok
+      |M^f| vs bound of the proof                    5.1730e-03 <= 6.0913e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         2.7718e+00 <= 3.7800e+00  ok
+   polynomial eps=0.05     zeta=0.1   M^f = -1.513e-02 (direct -1.513e-02)  [z1=0.1 eps=0.046 C=1.10]
+      sum of the four terms = entry                  -1.5132317207e-02 = -1.5132317207e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               2.1870e+00 <= 2.1507e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.8893e-03 <= 2.0166e+00  ok
+      large sigma: |T3| vs eps|x||w|                 7.0402e-04 <= 2.3908e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.7563e-02 <= 1.5418e+00  ok
+      |M^f| vs bound of the proof                    1.5132e-02 <= 3.7976e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.7809e+00 <= 2.4268e+00  ok
+   truncated SVD           zeta=0.03  M^f = -1.147e-03 (direct -1.147e-03)  [z1=0.03 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -1.1468602853e-03 = -1.1468602853e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               2.4157e+00 <= 3.3333e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               7.5007e-03 <= 3.1255e+00  ok
+      large sigma: |T3| vs eps|x||w|                 1.7375e-18 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          8.4848e-03 <= 2.1977e-01  ok
+      |M^f| vs bound of the proof                    1.1469e-03 <= 3.3454e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         2.1977e-01 <= 3.0000e-01  ok
+   fuzzy threshold [z,2z)  zeta=0.03  M^f = -9.322e-03 (direct -9.322e-03)  [z1=0.06 eps=0.000 C=2.00]
+      sum of the four terms = entry                  -9.3222475837e-03 = -9.3222475837e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               2.4111e+00 <= 5.0000e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               5.4669e-03 <= 4.6883e+00  ok
+      large sigma: |T3| vs eps|x||w|                 2.8679e-18 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.4626e-02 <= 1.3186e+00  ok
+      |M^f| vs bound of the proof                    9.3222e-03 <= 6.0071e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.3186e+00 <= 1.8000e+00  ok
+   Tikhonov eps=0.04       zeta=0.03  M^f = +1.240e-01 (direct +1.240e-01)  [z1=0.03 eps=0.040 C=2.50]
+      sum of the four terms = entry                  1.2401630923e-01 = 1.2401630923e-01  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               5.2205e+01 <= 1.1800e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.2570e-01 <= 1.1064e+01  ok
+      large sigma: |T3| vs eps|x||w|                 1.9712e-04 <= 2.0781e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.3272e-03 <= 7.6920e-01  ok
+      |M^f| vs bound of the proof                    1.2402e-01 <= 1.2041e+01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         9.7701e-01 <= 1.3300e+00  ok
+   polynomial eps=0.05     zeta=0.03  M^f = +1.203e-02 (direct +1.203e-02)  [z1=0.03 eps=0.046 C=1.10]
+      sum of the four terms = entry                  1.2033228605e-02 = 1.2033228605e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.8088e+01 <= 7.1698e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.4940e-02 <= 6.7228e+00  ok
+      large sigma: |T3| vs eps|x||w|                 3.5375e-05 <= 2.4093e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          2.7087e-03 <= 4.6252e-01  ok
+      |M^f| vs bound of the proof                    1.2033e-02 <= 7.4264e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         7.0346e-01 <= 9.5600e-01  ok
+   truncated SVD           zeta=0.01  M^f = +4.571e-03 (direct +4.571e-03)  [z1=0.01 eps=0.000 C=0.00]
+      sum of the four terms = entry                  4.5705246641e-03 = 4.5705246641e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               4.5181e+00 <= 1.0000e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               6.1463e-03 <= 9.3765e+00  ok
+      large sigma: |T3| vs eps|x||w|                 1.5024e-18 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.4130e-03 <= 7.3257e-02  ok
+      |M^f| vs bound of the proof                    4.5705e-03 <= 9.4499e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         7.3257e-02 <= 1.0000e-01  ok
+   fuzzy threshold [z,2z)  zeta=0.01  M^f = +2.432e-03 (direct +2.432e-03)  [z1=0.02 eps=0.000 C=2.00]
+      sum of the four terms = entry                  2.4324556882e-03 = 2.4324556882e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               2.4568e+00 <= 1.5000e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               4.0199e-03 <= 1.4065e+01  ok
+      large sigma: |T3| vs eps|x||w|                 1.7375e-18 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.4246e-03 <= 4.3954e-01  ok
+      |M^f| vs bound of the proof                    2.4325e-03 <= 1.4504e+01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         4.3954e-01 <= 6.0000e-01  ok
+   Tikhonov eps=0.04       zeta=0.01  M^f = +5.987e-01 (direct +5.987e-01)  [z1=0.01 eps=0.040 C=2.50]
+      sum of the four terms = entry                  5.9865401543e-01 = 5.9865401543e-01  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.2845e+01 <= 3.5400e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               5.9921e-01 <= 3.3193e+01  ok
+      large sigma: |T3| vs eps|x||w|                 8.8049e-05 <= 2.0781e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          3.0035e-04 <= 2.5640e-01  ok
+      |M^f| vs bound of the proof                    5.9865e-01 <= 3.3657e+01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         4.6421e-01 <= 6.3000e-01  ok
+   polynomial eps=0.05     zeta=0.01  M^f = +1.381e-01 (direct +1.381e-01)  [z1=0.01 eps=0.021 C=1.10]
+      sum of the four terms = entry                  1.3809699133e-01 = 1.3809699133e-01  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               6.8611e+01 <= 2.1251e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.3888e-01 <= 1.9926e+01  ok
+      large sigma: |T3| vs eps|x||w|                 3.8614e-06 <= 1.0687e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          6.2114e-04 <= 1.5417e-01  ok
+      |M^f| vs bound of the proof                    1.3810e-01 <= 2.0188e+01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         2.6104e-01 <= 3.5444e-01  ok
+ G0 (no)  instance: sweeps=22 off=2.4e-15 sigma_min=2.526e-03 sigma_max=5.500  M^{-1}((s,n),(t,0)) = 0.000000 (walks 0)
+      promise: max walks from (s,n) = 1;  |x|^2 = 22 (4n-3 = 81)
+      no-instance: max |M^f((s,n),(t,0))| over 3 filters x 3 thresholds = 0.0e+00
+   all identities and inequalities hold
+$ ./lay_back_robust 6 6
+m=6 r=6 n=|V(G)|=31 |V(lay)|=992 D=14
+ G1 (yes) instance: sweeps=25 off=5.0e-15 sigma_min=3.693e-04 sigma_max=6.673  M^{-1}((s,n),(t,0)) = 1.000000 (walks 1)
+      promise: max walks from (s,n) = 1;  |x|^2 = 121 (4n-3 = 121)
+      Y = row (x_0,14): |Y|^2 = 196607 = (r^2+2r)4^m-1 = 196607, Y_(t,0) = 384 = r2^m, <x,Y> = 512 = (r+2)2^m = 512
+      identity beta<x,Y> - |Y|^2 = 1 (should be 1)
+      <x,w> = -theta^2                               -5.0862888910e-06 = -5.0862888910e-06  ok
+      |w|^2 = 1 - beta^2/|y|^2                       2.4999618528e-01 = 2.4999618528e-01  ok
+      |w|^2 <= 2/(r+2)                               2.5000e-01 <= 2.5000e-01  ok
+      |Nw|^2 = 2 sum_v phi(v)^2 + 2 theta^4          4.9979400279e-01 = 4.9979400279e-01  ok
+      |Nw|^2 <= 4/r + 2 theta^4                      4.9979e-01 <= 6.6667e-01  ok
+      max_j |<u_j,w> - sigma_j<v_j,Nw>| = 1.2e-13
+   truncated SVD           zeta=0.3   M^f = -4.474e-03 (direct -4.474e-03)  [z1=0.3 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -4.4738797346e-03 = -4.4738797346e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.0338e-01 <= 3.3333e+00  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               2.4537e-06 <= 7.1615e-02  ok
+      large sigma: |T3| vs eps|x||w|                 1.2716e-19 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          4.4712e-03 <= 2.3330e+00  ok
+      |M^f| vs bound of the proof                    4.4739e-03 <= 2.4046e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         2.3330e+00 <= 3.0000e+00  ok
+   fuzzy threshold [z,2z)  zeta=0.3   M^f = -1.974e-03 (direct -1.974e-03)  [z1=0.6 eps=0.000 C=2.00]
+      sum of the four terms = entry                  -1.9739050818e-03 = -1.9739050818e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               6.7996e-01 <= 5.0000e+00  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               7.4666e-07 <= 1.0742e-01  ok
+      large sigma: |T3| vs eps|x||w|                 9.4890e-22 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.9681e-03 <= 1.3998e+01  ok
+      |M^f| vs bound of the proof                    1.9739e-03 <= 1.4105e+01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.3998e+01 <= 1.8000e+01  ok
+   Tikhonov eps=0.04       zeta=0.3   M^f = -6.211e-03 (direct -6.211e-03)  [z1=0.3 eps=0.040 C=2.50]
+      sum of the four terms = entry                  -6.2110474544e-03 = -6.2110474544e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               9.2734e-01 <= 1.1800e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               4.2052e-05 <= 2.5352e-01  ok
+      large sigma: |T3| vs eps|x||w|                 1.2594e-04 <= 2.2000e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          6.3740e-03 <= 8.1654e+00  ok
+      |M^f| vs bound of the proof                    6.2110e-03 <= 8.6389e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         8.3854e+00 <= 1.0780e+01  ok
+   polynomial eps=0.05     zeta=0.3   M^f = +1.566e-03 (direct +1.566e-03)  [z1=0.3 eps=0.050 C=1.11]
+      sum of the four terms = entry                  1.5655464096e-03 = 1.5655464096e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.2308e-01 <= 7.1820e+00  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               4.4443e-07 <= 1.5430e-01  ok
+      large sigma: |T3| vs eps|x||w|                 1.1214e-04 <= 2.7241e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.4581e-03 <= 4.9111e+00  ok
+      |M^f| vs bound of the proof                    1.5655e-03 <= 5.3378e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         5.1835e+00 <= 6.6619e+00  ok
+   truncated SVD           zeta=0.1   M^f = -6.370e-02 (direct -6.370e-02)  [z1=0.1 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -6.3704347064e-02 = -6.3704347064e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.3943e-01 <= 1.0000e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.7996e-05 <= 2.1484e-01  ok
+      large sigma: |T3| vs eps|x||w|                 1.1329e-19 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          6.3717e-02 <= 7.7766e-01  ok
+      |M^f| vs bound of the proof                    6.3704e-02 <= 9.9251e-01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         7.7766e-01 <= 1.0000e+00  ok
+   fuzzy threshold [z,2z)  zeta=0.1   M^f = -8.749e-02 (direct -8.749e-02)  [z1=0.2 eps=0.000 C=2.00]
+      sum of the four terms = entry                  -8.7494281068e-02 = -8.7494281068e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.3943e-01 <= 1.5000e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.8100e-05 <= 3.2227e-01  ok
+      large sigma: |T3| vs eps|x||w|                 1.1329e-19 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          8.7507e-02 <= 4.6659e+00  ok
+      |M^f| vs bound of the proof                    8.7494e-02 <= 4.9882e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         4.6659e+00 <= 6.0000e+00  ok
+   Tikhonov eps=0.04       zeta=0.1   M^f = -3.797e-03 (direct -3.797e-03)  [z1=0.1 eps=0.040 C=2.50]
+      sum of the four terms = entry                  -3.7971876347e-03 = -3.7971876347e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               3.3301e+00 <= 3.5400e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               6.2408e-04 <= 7.6055e-01  ok
+      large sigma: |T3| vs eps|x||w|                 2.9650e-03 <= 2.2000e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          7.3812e-03 <= 2.7218e+00  ok
+      |M^f| vs bound of the proof                    3.7972e-03 <= 3.7024e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         2.9418e+00 <= 3.7800e+00  ok
+   polynomial eps=0.05     zeta=0.1   M^f = -1.074e-02 (direct -1.074e-02)  [z1=0.1 eps=0.046 C=1.10]
+      sum of the four terms = entry                  -1.0744957985e-02 = -1.0744957985e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.0122e+00 <= 2.1509e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.5459e-05 <= 4.6211e-01  ok
+      large sigma: |T3| vs eps|x||w|                 4.2282e-03 <= 2.5463e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.5004e-02 <= 1.6367e+00  ok
+      |M^f| vs bound of the proof                    1.0745e-02 <= 2.3534e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.8913e+00 <= 2.4287e+00  ok
+   truncated SVD           zeta=0.03  M^f = -7.209e-03 (direct -7.209e-03)  [z1=0.03 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -7.2091653915e-03 = -7.2091653915e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.4629e+00 <= 3.3333e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               2.3313e-04 <= 7.1615e-01  ok
+      large sigma: |T3| vs eps|x||w|                 1.1329e-19 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          6.9710e-03 <= 2.3330e-01  ok
+      |M^f| vs bound of the proof                    7.2092e-03 <= 9.4945e-01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         2.3330e-01 <= 3.0000e-01  ok
+   fuzzy threshold [z,2z)  zeta=0.03  M^f = -7.203e-03 (direct -7.203e-03)  [z1=0.06 eps=0.000 C=2.00]
+      sum of the four terms = entry                  -7.2027392706e-03 = -7.2027392706e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.3141e+00 <= 5.0000e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               2.2694e-04 <= 1.0742e+00  ok
+      large sigma: |T3| vs eps|x||w|                 1.1329e-19 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          6.9707e-03 <= 1.3998e+00  ok
+      |M^f| vs bound of the proof                    7.2027e-03 <= 2.4740e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.3998e+00 <= 1.8000e+00  ok
+   Tikhonov eps=0.04       zeta=0.03  M^f = +2.121e-03 (direct +2.121e-03)  [z1=0.03 eps=0.040 C=2.50]
+      sum of the four terms = entry                  2.1210315783e-03 = 2.1210315783e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               2.8925e+01 <= 1.1800e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.2740e-03 <= 2.5352e+00  ok
+      large sigma: |T3| vs eps|x||w|                 8.3768e-05 <= 2.2000e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.0641e-03 <= 8.1654e-01  ok
+      |M^f| vs bound of the proof                    2.1210e-03 <= 3.5717e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.0365e+00 <= 1.3300e+00  ok
+   polynomial eps=0.05     zeta=0.03  M^f = -1.473e-03 (direct -1.473e-03)  [z1=0.03 eps=0.042 C=1.10]
+      sum of the four terms = entry                  -1.4733796993e-03 = -1.4733796993e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               4.4428e+00 <= 7.1555e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               9.1001e-04 <= 1.5373e+00  ok
+      large sigma: |T3| vs eps|x||w|                 1.7339e-05 <= 2.3147e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          2.3610e-03 <= 4.9099e-01  ok
+      |M^f| vs bound of the proof                    1.4734e-03 <= 2.2598e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         7.2246e-01 <= 9.2597e-01  ok
+   truncated SVD           zeta=0.01  M^f = -1.377e-04 (direct -1.377e-04)  [z1=0.01 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -1.3772226693e-04 = -1.3772226693e-04  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               4.3093e+00 <= 1.0000e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.2646e-03 <= 2.1484e+00  ok
+      large sigma: |T3| vs eps|x||w|                 9.0438e-22 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.3973e-03 <= 7.7766e-02  ok
+      |M^f| vs bound of the proof                    1.3772e-04 <= 2.2262e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         7.7766e-02 <= 1.0000e-01  ok
+   fuzzy threshold [z,2z)  zeta=0.01  M^f = -4.310e-04 (direct -4.310e-04)  [z1=0.02 eps=0.000 C=2.00]
+      sum of the four terms = entry                  -4.3099973678e-04 = -4.3099973678e-04  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               3.7633e+00 <= 1.5000e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               9.7432e-04 <= 3.2227e+00  ok
+      large sigma: |T3| vs eps|x||w|                 1.1329e-19 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.4002e-03 <= 4.6659e-01  ok
+      |M^f| vs bound of the proof                    4.3100e-04 <= 3.6893e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         4.6659e-01 <= 6.0000e-01  ok
+   Tikhonov eps=0.04       zeta=0.01  M^f = +2.039e-02 (direct +2.039e-02)  [z1=0.01 eps=0.040 C=2.50]
+      sum of the four terms = entry                  2.0391204178e-02 = 2.0391204178e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.6772e+02 <= 3.5400e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               2.0642e-02 <= 7.6055e+00  ok
+      large sigma: |T3| vs eps|x||w|                 6.1885e-05 <= 2.2000e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.8337e-04 <= 2.7218e-01  ok
+      |M^f| vs bound of the proof                    2.0391e-02 <= 8.0977e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         4.9218e-01 <= 6.3000e-01  ok
+   polynomial eps=0.05     zeta=0.01  M^f = +3.576e-03 (direct +3.576e-03)  [z1=0.01 eps=0.030 C=1.10]
+      sum of the four terms = entry                  3.5756611000e-03 = 3.5756611000e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               3.2287e+01 <= 2.1349e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.9920e-03 <= 4.5867e+00  ok
+      large sigma: |T3| vs eps|x||w|                 3.3308e-06 <= 1.6684e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          4.0788e-04 <= 1.6366e-01  ok
+      |M^f| vs bound of the proof                    3.5757e-03 <= 4.9172e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         3.3050e-01 <= 4.2280e-01  ok
+ G0 (no)  instance: sweeps=26 off=4.8e-15 sigma_min=3.693e-04 sigma_max=6.644  M^{-1}((s,n),(t,0)) = 0.000000 (walks 0)
+      promise: max walks from (s,n) = 1;  |x|^2 = 32 (4n-3 = 121)
+      no-instance: max |M^f((s,n),(t,0))| over 3 filters x 3 thresholds = 0.0e+00
+   all identities and inequalities hold
+$ ./lay_back_robust 8 8
+m=8 r=8 n=|V(G)|=41 |V(lay)|=1722 D=18
+ G1 (yes) instance: sweeps=28 off=3.6e-15 sigma_min=6.230e-05 sigma_max=7.640  M^{-1}((s,n),(t,0)) = 1.000000 (walks 1)
+      promise: max walks from (s,n) = 1;  |x|^2 = 161 (4n-3 = 161)
+      Y = row (x_0,18): |Y|^2 = 5242879 = (r^2+2r)4^m-1 = 5242879, Y_(t,0) = 2048 = r2^m, <x,Y> = 2560 = (r+2)2^m = 2560
+      identity beta<x,Y> - |Y|^2 = 1 (should be 1)
+      <x,w> = -theta^2                               -1.9073489960e-07 = -1.9073489966e-07  ok
+      |w|^2 = 1 - beta^2/|y|^2                       1.9999984741e-01 = 1.9999984741e-01  ok
+      |w|^2 <= 2/(r+2)                               2.0000e-01 <= 2.0000e-01  ok
+      |Nw|^2 = 2 sum_v phi(v)^2 + 2 theta^4          3.9998931884e-01 = 3.9998931884e-01  ok
+      |Nw|^2 <= 4/r + 2 theta^4                      3.9999e-01 <= 5.0000e-01  ok
+      max_j |<u_j,w> - sigma_j<v_j,Nw>| = 1.6e-13
+   truncated SVD           zeta=0.3   M^f = -1.374e-03 (direct -1.374e-03)  [z1=0.3 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -1.3735176061e-03 = -1.3735176061e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.0291e-01 <= 3.3333e+00  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.7074e-07 <= 1.6522e-02  ok
+      large sigma: |T3| vs eps|x||w|                 5.9472e-20 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.3737e-03 <= 2.4075e+00  ok
+      |M^f| vs bound of the proof                    1.3735e-03 <= 2.4240e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         2.4075e+00 <= 3.0000e+00  ok
+   fuzzy threshold [z,2z)  zeta=0.3   M^f = -5.184e-04 (direct -5.184e-04)  [z1=0.6 eps=0.000 C=2.00]
+      sum of the four terms = entry                  -5.1844274772e-04 = -5.1844274772e-04  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               6.5452e-01 <= 5.0000e+00  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               5.8905e-07 <= 2.4782e-02  ok
+      large sigma: |T3| vs eps|x||w|                 8.1623e-22 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          5.1766e-04 <= 1.4445e+01  ok
+      |M^f| vs bound of the proof                    5.1844e-04 <= 1.4470e+01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.4445e+01 <= 1.8000e+01  ok
+   Tikhonov eps=0.04       zeta=0.3   M^f = -3.706e-03 (direct -3.706e-03)  [z1=0.3 eps=0.040 C=2.50]
+      sum of the four terms = entry                  -3.7056119878e-03 = -3.7056119878e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.9856e-01 <= 1.1800e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.0021e-06 <= 5.8486e-02  ok
+      large sigma: |T3| vs eps|x||w|                 3.2579e-05 <= 2.2698e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          3.7390e-03 <= 8.4261e+00  ok
+      |M^f| vs bound of the proof                    3.7056e-03 <= 8.7116e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         8.6531e+00 <= 1.0780e+01  ok
+   polynomial eps=0.05     zeta=0.3   M^f = +1.193e-03 (direct +1.193e-03)  [z1=0.3 eps=0.048 C=1.10]
+      sum of the four terms = entry                  1.1927525635e-03 = 1.1927525635e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.1396e-01 <= 7.1762e+00  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               7.1458e-09 <= 3.5568e-02  ok
+      large sigma: |T3| vs eps|x||w|                 1.9590e-05 <= 2.7279e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.1733e-03 <= 5.0672e+00  ok
+      |M^f| vs bound of the proof                    1.1928e-03 <= 5.3755e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         5.3399e+00 <= 6.6508e+00  ok
+   truncated SVD           zeta=0.1   M^f = +1.872e-02 (direct +1.872e-02)  [z1=0.1 eps=0.000 C=0.00]
+      sum of the four terms = entry                  1.8722896554e-02 = 1.8722896554e-02  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.2392e-01 <= 1.0000e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.5896e-08 <= 4.9565e-02  ok
+      large sigma: |T3| vs eps|x||w|                 4.6966e-20 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.8723e-02 <= 8.0249e-01  ok
+      |M^f| vs bound of the proof                    1.8723e-02 <= 8.5205e-01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         8.0249e-01 <= 1.0000e+00  ok
+   fuzzy threshold [z,2z)  zeta=0.1   M^f = +2.993e-03 (direct +2.993e-03)  [z1=0.2 eps=0.000 C=2.00]
+      sum of the four terms = entry                  2.9927906626e-03 = 2.9927906626e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.0970e-01 <= 1.5000e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               2.3665e-07 <= 7.4347e-02  ok
+      large sigma: |T3| vs eps|x||w|                 4.6966e-20 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          2.9932e-03 <= 4.8149e+00  ok
+      |M^f| vs bound of the proof                    2.9928e-03 <= 4.8893e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         4.8149e+00 <= 6.0000e+00  ok
+   Tikhonov eps=0.04       zeta=0.1   M^f = -3.310e-03 (direct -3.310e-03)  [z1=0.1 eps=0.040 C=2.50]
+      sum of the four terms = entry                  -3.3097365546e-03 = -3.3097365546e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.5648e+00 <= 3.5400e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               2.3143e-05 <= 1.7546e-01  ok
+      large sigma: |T3| vs eps|x||w|                 4.7419e-04 <= 2.2698e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          2.8585e-03 <= 2.8087e+00  ok
+      |M^f| vs bound of the proof                    3.3097e-03 <= 3.2111e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         3.0357e+00 <= 3.7800e+00  ok
+   polynomial eps=0.05     zeta=0.1   M^f = -6.749e-03 (direct -6.749e-03)  [z1=0.1 eps=0.045 C=1.10]
+      sum of the four terms = entry                  -6.7490555128e-03 = -6.7490555128e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               8.4845e-01 <= 2.1492e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               7.8535e-07 <= 1.0652e-01  ok
+      large sigma: |T3| vs eps|x||w|                 2.7604e-04 <= 2.5308e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          6.4736e-03 <= 1.6889e+00  ok
+      |M^f| vs bound of the proof                    6.7491e-03 <= 2.0485e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.9420e+00 <= 2.4168e+00  ok
+   truncated SVD           zeta=0.03  M^f = -4.098e-03 (direct -4.098e-03)  [z1=0.03 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -4.0981504757e-03 = -4.0981504757e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.1512e+00 <= 3.3333e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               4.1134e-06 <= 1.6522e-01  ok
+      large sigma: |T3| vs eps|x||w|                 4.6966e-20 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          4.0938e-03 <= 2.4075e-01  ok
+      |M^f| vs bound of the proof                    4.0982e-03 <= 4.0596e-01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         2.4075e-01 <= 3.0000e-01  ok
+   fuzzy threshold [z,2z)  zeta=0.03  M^f = -6.837e-03 (direct -6.837e-03)  [z1=0.06 eps=0.000 C=2.00]
+      sum of the four terms = entry                  -6.8370181692e-03 = -6.8370181692e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               1.1512e+00 <= 5.0000e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               2.6967e-06 <= 2.4782e-01  ok
+      large sigma: |T3| vs eps|x||w|                 4.6966e-20 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          6.8341e-03 <= 1.4445e+00  ok
+      |M^f| vs bound of the proof                    6.8370e-03 <= 1.6923e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.4445e+00 <= 1.8000e+00  ok
+   Tikhonov eps=0.04       zeta=0.03  M^f = -6.639e-04 (direct -6.639e-04)  [z1=0.03 eps=0.040 C=2.50]
+      sum of the four terms = entry                  -6.6390036205e-04 = -6.6390036204e-04  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               7.5886e+00 <= 1.1800e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               2.9300e-04 <= 5.8486e-01  ok
+      large sigma: |T3| vs eps|x||w|                 9.6121e-05 <= 2.2698e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          8.6059e-04 <= 8.4261e-01  ok
+      |M^f| vs bound of the proof                    6.6390e-04 <= 1.6545e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         1.0696e+00 <= 1.3300e+00  ok
+   polynomial eps=0.05     zeta=0.03  M^f = -2.006e-03 (direct -2.006e-03)  [z1=0.03 eps=0.041 C=1.10]
+      sum of the four terms = entry                  -2.0055566935e-03 = -2.0055566935e-03  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               2.0349e+00 <= 7.1505e+01  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.0078e-05 <= 3.5441e-01  ok
+      large sigma: |T3| vs eps|x||w|                 9.2555e-05 <= 2.3034e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.9429e-03 <= 5.0666e-01  ok
+      |M^f| vs bound of the proof                    2.0056e-03 <= 1.0914e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         7.3700e-01 <= 9.1551e-01  ok
+   truncated SVD           zeta=0.01  M^f = -8.660e-04 (direct -8.660e-04)  [z1=0.01 eps=0.000 C=0.00]
+      sum of the four terms = entry                  -8.6598937584e-04 = -8.6598937584e-04  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               2.9460e+00 <= 1.0000e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.3927e-05 <= 4.9565e-01  ok
+      large sigma: |T3| vs eps|x||w|                 6.8688e-20 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          8.3187e-04 <= 8.0249e-02  ok
+      |M^f| vs bound of the proof                    8.6599e-04 <= 5.7590e-01  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         8.0249e-02 <= 1.0000e-01  ok
+   fuzzy threshold [z,2z)  zeta=0.01  M^f = -8.406e-04 (direct -8.406e-04)  [z1=0.02 eps=0.000 C=2.00]
+      sum of the four terms = entry                  -8.4059890145e-04 = -8.4059890145e-04  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               2.5764e+00 <= 1.5000e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               6.7489e-06 <= 7.4347e-01  ok
+      large sigma: |T3| vs eps|x||w|                 4.6966e-20 <= 0.0000e+00  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          8.3366e-04 <= 4.8149e-01  ok
+      |M^f| vs bound of the proof                    8.4060e-04 <= 1.2250e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         4.8149e-01 <= 6.0000e-01  ok
+   Tikhonov eps=0.04       zeta=0.01  M^f = +9.726e-04 (direct +9.726e-04)  [z1=0.01 eps=0.040 C=2.50]
+      sum of the four terms = entry                  9.7262940301e-04 = 9.7262940310e-04  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               5.3782e+01 <= 3.5400e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               1.1869e-03 <= 1.7546e+00  ok
+      large sigma: |T3| vs eps|x||w|                 6.1598e-05 <= 2.2698e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          1.5248e-04 <= 2.8087e-01  ok
+      |M^f| vs bound of the proof                    9.7263e-04 <= 2.2624e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         5.0785e-01 <= 6.3000e-01  ok
+   polynomial eps=0.05     zeta=0.01  M^f = -2.513e-05 (direct -2.513e-05)  [z1=0.01 eps=0.031 C=1.10]
+      sum of the four terms = entry                  -2.5131301312e-05 = -2.5131301302e-05  ok
+      Claim 1: |S_g Y| vs (1+eps+C)/z1               8.6432e+00 <= 2.1355e+02  ok
+      |c<x,S_g Y>| vs c|x|(1+eps+C)/z1               3.5252e-04 <= 1.0585e+00  ok
+      large sigma: |T3| vs eps|x||w|                 1.9575e-05 <= 1.7578e-01  ok
+      small sigma: |T4| vs (1+C) z1 |x||Nw|          3.5788e-04 <= 1.6889e-01  ok
+      |M^f| vs bound of the proof                    2.5131e-05 <= 1.4031e+00  ok
+      eps and zeta terms vs 7eps + 10(1+C)z1         3.4467e-01 <= 4.2730e-01  ok
+ G0 (no)  instance: sweeps=29 off=2.6e-15 sigma_min=6.230e-05 sigma_max=7.621  M^{-1}((s,n),(t,0)) = 0.000000 (walks 0)
+      promise: max walks from (s,n) = 1;  |x|^2 = 42 (4n-3 = 161)
+      no-instance: max |M^f((s,n),(t,0))| over 3 filters x 3 thresholds = 0.0e+00
+   all identities and inequalities hold

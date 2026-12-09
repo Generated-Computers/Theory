@@ -1,0 +1,115 @@
+$ ./lay_lapack B 10 10 0
+backward yes m=10 r=10 L=0 |V(G)|=51 |V(lay)|=2652  sigma_min=1.141e-05  inverse entry 1.000000
+   zeta=3e-02 dropped=  60  truncated -4.448e-03  Tikhonov -8.053e-04
+   zeta=1e-02 dropped=  54  truncated -9.550e-04  Tikhonov -7.298e-05
+   zeta=3e-03 dropped=  47  truncated -1.031e-04  Tikhonov +5.245e-04
+   zeta=1e-03 dropped=  41  truncated +8.061e-05  Tikhonov +1.492e-03
+   zeta=3e-04 dropped=  35  truncated +1.043e-03  Tikhonov +2.324e-02
+   zeta=1e-04 dropped=  31  truncated +5.233e-04  Tikhonov +2.309e-01
+   zeta=3e-05 dropped=   1  truncated -2.157e-02  Tikhonov +7.788e-01
+   zeta=1e-05 dropped=   0  truncated +1.000e+00  Tikhonov +9.696e-01
+   zeta=3e-06 dropped=   0  truncated +1.000e+00  Tikhonov +9.972e-01
+   zeta=1e-06 dropped=   0  truncated +1.000e+00  Tikhonov +9.997e-01
+backward no  m=10 r=10 L=0 |V(G)|=51 |V(lay)|=2652  sigma_min=1.141e-05  inverse entry -0.000000
+   zeta=3e-02 dropped=  60  truncated +9.540e-15  Tikhonov +9.520e-15
+   zeta=1e-02 dropped=  54  truncated +9.540e-15  Tikhonov +9.525e-15
+   zeta=3e-03 dropped=  47  truncated +9.540e-15  Tikhonov +9.395e-15
+   zeta=1e-03 dropped=  41  truncated +9.540e-15  Tikhonov +8.342e-15
+   zeta=3e-04 dropped=  35  truncated +9.539e-15  Tikhonov +2.579e-15
+   zeta=1e-04 dropped=  31  truncated +9.539e-15  Tikhonov -2.600e-15
+   zeta=3e-05 dropped=   1  truncated -3.695e-15  Tikhonov -3.944e-15
+   zeta=1e-05 dropped=   0  truncated -4.164e-15  Tikhonov -4.137e-15
+   zeta=3e-06 dropped=   0  truncated -4.164e-15  Tikhonov -4.162e-15
+   zeta=1e-06 dropped=   0  truncated -4.164e-15  Tikhonov -4.164e-15
+$ ./lay_lapack F 10 10 0
+forward  yes m=10 r=10 L=0 |V(G)|=51 |V(lay)|=2652  sigma_min=1.132e-05  inverse entry 1.000000
+   zeta=3e-02 dropped=  60  truncated +1.761e-02  Tikhonov +2.014e-02
+   zeta=1e-02 dropped=  54  truncated +1.935e-02  Tikhonov +2.242e-02
+   zeta=3e-03 dropped=  48  truncated +2.117e-02  Tikhonov +2.624e-02
+   zeta=1e-03 dropped=  41  truncated +2.326e-02  Tikhonov +3.339e-02
+   zeta=3e-04 dropped=  34  truncated +3.121e-02  Tikhonov +6.548e-02
+   zeta=1e-04 dropped=  30  truncated +3.220e-02  Tikhonov +2.672e-01
+   zeta=3e-05 dropped=   1  truncated +3.245e-02  Tikhonov +7.878e-01
+   zeta=1e-05 dropped=   0  truncated +1.000e+00  Tikhonov +9.707e-01
+   zeta=3e-06 dropped=   0  truncated +1.000e+00  Tikhonov +9.973e-01
+   zeta=1e-06 dropped=   0  truncated +1.000e+00  Tikhonov +9.997e-01
+forward  no  m=10 r=10 L=0 |V(G)|=51 |V(lay)|=2652  sigma_min=1.132e-05  inverse entry 0.000000
+   zeta=3e-02 dropped=  60  truncated +3.494e-18  Tikhonov +3.908e-18
+   zeta=1e-02 dropped=  54  truncated +3.764e-18  Tikhonov +4.303e-18
+   zeta=3e-03 dropped=  48  truncated +4.074e-18  Tikhonov +5.107e-18
+   zeta=1e-03 dropped=  41  truncated +4.431e-18  Tikhonov +7.497e-18
+   zeta=3e-04 dropped=  34  truncated +5.601e-18  Tikhonov +1.605e-17
+   zeta=1e-04 dropped=  30  truncated +1.186e-17  Tikhonov +5.058e-17
+   zeta=3e-05 dropped=   1  truncated +1.189e-17  Tikhonov +1.369e-16
+   zeta=1e-05 dropped=   0  truncated +1.721e-16  Tikhonov +1.672e-16
+   zeta=3e-06 dropped=   0  truncated +1.721e-16  Tikhonov +1.716e-16
+   zeta=1e-06 dropped=   0  truncated +1.721e-16  Tikhonov +1.720e-16
+$ ./lay_lapack F 12 4 24
+forward  yes m=12 r=4 L=24 |V(G)|=69 |V(lay)|=4830  sigma_min=5.247e-06  inverse entry 1.000000
+   zeta=3e-02 dropped=  82  truncated -6.222e-03  Tikhonov -1.811e-02
+   zeta=1e-02 dropped=  75  truncated +6.550e-03  Tikhonov -2.912e-02
+   zeta=3e-03 dropped=  67  truncated -3.145e-02  Tikhonov -3.057e-02
+   zeta=1e-03 dropped=  60  truncated -3.139e-02  Tikhonov -2.660e-02
+   zeta=3e-04 dropped=  54  truncated -3.134e-02  Tikhonov -4.562e-03
+   zeta=1e-04 dropped=  48  truncated -3.100e-02  Tikhonov +6.378e-02
+   zeta=3e-05 dropped=   1  truncated +2.546e-03  Tikhonov +4.345e-01
+   zeta=1e-05 dropped=   1  truncated +2.546e-03  Tikhonov +8.734e-01
+   zeta=3e-06 dropped=   0  truncated +1.000e+00  Tikhonov +9.871e-01
+   zeta=1e-06 dropped=   0  truncated +1.000e+00  Tikhonov +9.986e-01
+forward  no  m=12 r=4 L=24 |V(G)|=69 |V(lay)|=4830  sigma_min=5.247e-06  inverse entry -0.000000
+   zeta=3e-02 dropped=  82  truncated -2.220e-16  Tikhonov -2.239e-16
+   zeta=1e-02 dropped=  75  truncated -2.241e-16  Tikhonov -2.260e-16
+   zeta=3e-03 dropped=  67  truncated -2.261e-16  Tikhonov -2.274e-16
+   zeta=1e-03 dropped=  60  truncated -2.265e-16  Tikhonov -2.336e-16
+   zeta=3e-04 dropped=  54  truncated -2.269e-16  Tikhonov -2.769e-16
+   zeta=1e-04 dropped=  48  truncated -2.274e-16  Tikhonov -3.497e-16
+   zeta=3e-05 dropped=   1  truncated -3.569e-16  Tikhonov -4.435e-16
+   zeta=1e-05 dropped=   1  truncated -3.569e-16  Tikhonov -5.354e-16
+   zeta=3e-06 dropped=   0  truncated -5.616e-16  Tikhonov -5.589e-16
+   zeta=1e-06 dropped=   0  truncated -5.616e-16  Tikhonov -5.613e-16
+$ ./lay_lapack F 12 6 24
+forward  yes m=12 r=6 L=24 |V(G)|=73 |V(lay)|=5402  sigma_min=3.558e-06  inverse entry 1.000000
+   zeta=3e-02 dropped=  87  truncated -2.859e-03  Tikhonov -8.034e-03
+   zeta=1e-02 dropped=  80  truncated +3.071e-03  Tikhonov -1.336e-02
+   zeta=3e-03 dropped=  72  truncated -1.452e-02  Tikhonov -1.410e-02
+   zeta=1e-03 dropped=  65  truncated -1.449e-02  Tikhonov -1.226e-02
+   zeta=3e-04 dropped=  59  truncated -1.447e-02  Tikhonov -2.198e-03
+   zeta=1e-04 dropped=  53  truncated -1.432e-02  Tikhonov +3.022e-02
+   zeta=3e-05 dropped=  47  truncated +1.084e-03  Tikhonov +2.608e-01
+   zeta=1e-05 dropped=   1  truncated +1.084e-03  Tikhonov +7.601e-01
+   zeta=3e-06 dropped=   0  truncated +1.000e+00  Tikhonov +9.724e-01
+   zeta=1e-06 dropped=   0  truncated +1.000e+00  Tikhonov +9.969e-01
+forward  no  m=12 r=6 L=24 |V(G)|=73 |V(lay)|=5402  sigma_min=3.558e-06  inverse entry 0.000000
+   zeta=3e-02 dropped=  87  truncated +9.443e-17  Tikhonov +9.490e-17
+   zeta=1e-02 dropped=  80  truncated +9.497e-17  Tikhonov +9.570e-17
+   zeta=3e-03 dropped=  72  truncated +9.562e-17  Tikhonov +9.646e-17
+   zeta=1e-03 dropped=  65  truncated +9.600e-17  Tikhonov +9.904e-17
+   zeta=3e-04 dropped=  59  truncated +9.642e-17  Tikhonov +1.166e-16
+   zeta=1e-04 dropped=  53  truncated +9.690e-17  Tikhonov +1.573e-16
+   zeta=3e-05 dropped=  47  truncated +1.615e-16  Tikhonov +2.435e-16
+   zeta=1e-05 dropped=   1  truncated +1.615e-16  Tikhonov +4.053e-16
+   zeta=3e-06 dropped=   0  truncated +4.826e-16  Tikhonov +4.737e-16
+   zeta=1e-06 dropped=   0  truncated +4.826e-16  Tikhonov +4.816e-16
+$ ./lay_lapack F 12 8 24
+forward  yes m=12 r=8 L=24 |V(G)|=77 |V(lay)|=6006  sigma_min=2.651e-06  inverse entry 1.000000
+   zeta=3e-02 dropped=  93  truncated +8.506e-04  Tikhonov -4.463e-03
+   zeta=1e-02 dropped=  85  truncated +1.818e-03  Tikhonov -7.647e-03
+   zeta=3e-03 dropped=  77  truncated -8.364e-03  Tikhonov -8.109e-03
+   zeta=1e-03 dropped=  70  truncated -8.337e-03  Tikhonov -7.053e-03
+   zeta=3e-04 dropped=  63  truncated -8.325e-03  Tikhonov -1.335e-03
+   zeta=1e-04 dropped=  57  truncated -8.246e-03  Tikhonov +1.690e-02
+   zeta=3e-05 dropped=  52  truncated +6.105e-04  Tikhonov +1.636e-01
+   zeta=1e-05 dropped=   1  truncated +5.416e-04  Tikhonov +6.374e-01
+   zeta=3e-06 dropped=   1  truncated +5.416e-04  Tikhonov +9.513e-01
+   zeta=1e-06 dropped=   0  truncated +1.000e+00  Tikhonov +9.943e-01
+forward  no  m=12 r=8 L=24 |V(G)|=77 |V(lay)|=6006  sigma_min=2.651e-06  inverse entry -0.000000
+   zeta=3e-02 dropped=  92  truncated -6.957e-17  Tikhonov -6.998e-17
+   zeta=1e-02 dropped=  85  truncated -6.999e-17  Tikhonov -7.037e-17
+   zeta=3e-03 dropped=  77  truncated -7.041e-17  Tikhonov -7.052e-17
+   zeta=1e-03 dropped=  70  truncated -7.043e-17  Tikhonov -7.129e-17
+   zeta=3e-04 dropped=  63  truncated -7.045e-17  Tikhonov -7.898e-17
+   zeta=1e-04 dropped=  57  truncated -7.045e-17  Tikhonov -9.972e-17
+   zeta=3e-05 dropped=  52  truncated -1.122e-16  Tikhonov -1.067e-16
+   zeta=1e-05 dropped=   1  truncated -1.122e-16  Tikhonov -9.625e-17
+   zeta=3e-06 dropped=   1  truncated -1.122e-16  Tikhonov -8.862e-17
+   zeta=1e-06 dropped=   0  truncated -8.743e-17  Tikhonov -8.757e-17

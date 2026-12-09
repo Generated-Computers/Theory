@@ -134,10 +134,22 @@ promise problems are kept as promise problems (Section 2.4).
   exact identity between walk counts, ‖y‖² − y_t⟨x,y⟩ = −1, makes the dropped part of
   L⁻¹(s,t) = 1 equal to 1 up to 4^(−m). Proposition 7.10(a) only gave O(n^(−1/2)); on its graph
   the estimate is about 1/r, which a threshold of order 1/n could separate from 0. Proved in full;
-  checked with exact SVDs on graphs with 41 to 77 vertices (`robust_barrier.py`). The cancellation
-  does not survive the layering of Apers and Edenhofer (numerically the layered estimate is of
-  order 1/n and depends on ζ, `lay_robust.c`); after the layering only the polynomial bounds of
-  Proposition 7.10(b),(c) are proved, and Problem 36.4 asks for more.
+  checked with exact SVDs on graphs with 41 to 77 vertices (`robust_barrier.py`). After the
+  layering of Apers and Edenhofer see Proposition 7.12 (backward promise) and Problem 36.4.
+- **Proposition 7.12 (the layering under the backward promise; added 9 December 2026).** For the
+  same pair, reversed (so that the promise bounds the walks into t), and after the layering of
+  Apers and Edenhofer: for every threshold ζ ≥ n^(−a) and every (ζ,ε,C)-regularized inverse the
+  entry is exactly 0 on the no-instance and at most 7ε + 10(1+C)ζ + (1+ε+C)2^(−n/6) on the
+  yes-instance. At the threshold 1/(10n²p(n)²) of Apers and Edenhofer the entries of the effective
+  pseudoinverse differ by at most 1/(n²p(n)²) + 2^(−n/6), while the true inverse gives 1 and 0.
+  The layered graph has singular values at every scale, so there is no spectral gap; the proof
+  replaces it by the identity ⟨u_j,w⟩ = σ_j⟨v_j,Nw⟩, which makes every direction below the
+  threshold contribute in proportion to its singular value. Proved in full; every identity and
+  inequality checked on exact SVDs with 462 to 1,722 vertices (`lay_back_robust.c`). Under the
+  forward promise the cancellation fails after the layering: the computed estimate is of order
+  1/n, or, with s reaching the gadget by a path of length 2m+1, close to −2/(3r(r+2)) at every
+  threshold in a window (`lay_robust.c`, `lay_lapack.c`); only the bound O(n^(−1/2)) of
+  Proposition 7.10(b) is proved there (Problem 36.4).
 - **Theorem 12.11 and Remark 12.12 (rooted leaf-budget recursion; added 5 December 2026).** The
   same recursion decides the rooted language RootFew_k, in particular Lange's ReachUL-complete
   language STCON_ru, in space $`O(\log M\cdot(1+\log(k\tau^++1)/\log\log M))`$, where
@@ -301,3 +313,9 @@ their recorded outputs are included.
   question after the layering; the later problems of Section 36 move up by one), checks
   `verification/thresholds/robust_barrier.py` and `lay_robust.c`, two items in Appendix B, a
   paragraph in Section 1.2, and a mention in Remark 12.12. No other statement changed.
+- **9 December 2026, second update.** Added Proposition 7.12 (the layering under the backward
+  promise): after the layering of Apers and Edenhofer the pair of Proposition 7.11, reversed,
+  gives entries that differ by at most 7ε + 10(1+C)ζ + (1+ε+C)2^(−n/6), which answers the
+  backward half of Problem 36.4 for every c < 2. The discussion after it, the remark after
+  Problem 36.4, a sentence in Section 1.2, and Appendix B are updated; new checks
+  `verification/thresholds/lay_back_robust.c` and `lay_lapack.c`. No other statement changed.
